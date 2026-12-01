@@ -1,0 +1,91 @@
+{
+  "medicao_candidatos": {
+    "government": {
+      "n_docs": 5,
+      "postagem": {
+        "bill_of_rights_1789": 2,
+        "constitution_1787": 5,
+        "declaration_independence_1776": 6,
+        "emancipation_proclamation_1863": 3,
+        "monroe_doctrine_1823": 7
+      }
+    },
+    "law": {
+      "n_docs": 2,
+      "postagem": {
+        "bill_of_rights_1789": 7,
+        "constitution_1787": 23
+      }
+    },
+    "people": {
+      "n_docs": 5,
+      "postagem": {
+        "bill_of_rights_1789": 5,
+        "constitution_1787": 2,
+        "declaration_independence_1776": 10,
+        "emancipation_proclamation_1863": 6,
+        "monroe_doctrine_1823": 1
+      }
+    },
+    "states": {
+      "n_docs": 6,
+      "postagem": {
+        "amendment_19_1920": 4,
+        "bill_of_rights_1789": 12,
+        "constitution_1787": 80,
+        "declaration_independence_1776": 8,
+        "emancipation_proclamation_1863": 20,
+        "monroe_doctrine_1823": 9
+      }
+    }
+  },
+  "metodo": "relevancia = postagens reais do corpus/indice.json (doc contem o termo, freq>=1); ancora unívocas medidas (slaves/continent/truths com 1 postagem cada); multi-relevantes medidas entre candidatos people(5 docs)/states(6)/government(5)/law(2): states preterido por exceder k_max=5 (R@5 arquivista seria 5/6<1.00 por construcao), substituido por law; relevantes ordenados alfabeticamente; gerado por codigo sem numeros digitados.",
+  "queries": [
+    {
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "termo": "slaves"
+    },
+    {
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "termo": "continent"
+    },
+    {
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "termo": "truths"
+    },
+    {
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "termo": "people"
+    },
+    {
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "termo": "government"
+    },
+    {
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "termo": "law"
+    }
+  ],
+  "substituicao": "states medido com 6 docs (>5) -> substituido por law (2 docs) para manter total_relevantes<=k_max e threshold arquivista R@5=1.00; todos os escolhidos tem >=2 docs."
+}

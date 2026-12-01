@@ -1,0 +1,844 @@
+{
+  "ks": [
+    1,
+    3,
+    5
+  ],
+  "medias": [
+    {
+      "k": 1,
+      "media_precisao": 1.0,
+      "media_recall": 0.65,
+      "n_avaliadas": 6,
+      "n_total": 6,
+      "role": "arquivista"
+    },
+    {
+      "k": 3,
+      "media_precisao": 0.611111111111111,
+      "media_recall": 0.8666666666666667,
+      "n_avaliadas": 6,
+      "n_total": 6,
+      "role": "arquivista"
+    },
+    {
+      "k": 5,
+      "media_precisao": 0.5,
+      "media_recall": 1.0,
+      "n_avaliadas": 6,
+      "n_total": 6,
+      "role": "arquivista"
+    },
+    {
+      "k": 1,
+      "media_precisao": 1.0,
+      "media_recall": 0.31666666666666665,
+      "n_avaliadas": 4,
+      "n_total": 6,
+      "role": "publico"
+    },
+    {
+      "k": 3,
+      "media_precisao": 0.75,
+      "media_recall": 0.5333333333333333,
+      "n_avaliadas": 4,
+      "n_total": 6,
+      "role": "publico"
+    },
+    {
+      "k": 5,
+      "media_precisao": 0.45,
+      "media_recall": 0.5333333333333333,
+      "n_avaliadas": 4,
+      "n_total": 6,
+      "role": "publico"
+    }
+  ],
+  "metodo": "buscar(termo, role) ordenado por freq desc; P@k=hits/k, R@k=hits/total; vazio->sem_resultados true, P null, R 0.0; medias por (role,k) com precisao excluindo null (n_avaliadas explicito).",
+  "roles": [
+    "arquivista",
+    "publico"
+  ],
+  "tabela": [
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 3,
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 5,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 3,
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 5,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "emancipation_proclamation_1863"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "slaves",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "continent",
+      "topk": [
+        "monroe_doctrine_1823"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 3,
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "continent",
+      "topk": [
+        "monroe_doctrine_1823"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 5,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "continent",
+      "topk": [
+        "monroe_doctrine_1823"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 1,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "continent",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 3,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "continent",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 5,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "continent",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [
+        "declaration_independence_1776"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "truths",
+      "topk": [
+        "declaration_independence_1776"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 3,
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [
+        "declaration_independence_1776"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "truths",
+      "topk": [
+        "declaration_independence_1776"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 5,
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [
+        "declaration_independence_1776"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "truths",
+      "topk": [
+        "declaration_independence_1776"
+      ],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 1,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "truths",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 3,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "truths",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 0,
+      "k": 5,
+      "precision_at_k": null,
+      "recall_at_k": 0.0,
+      "relevantes": [
+        "declaration_independence_1776"
+      ],
+      "retornados": [],
+      "role": "publico",
+      "sem_resultados": true,
+      "termo": "truths",
+      "topk": [],
+      "total_relevantes": 1
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.2,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "declaration_independence_1776"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 3,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 5,
+      "k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "monroe_doctrine_1823"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "monroe_doctrine_1823"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.2,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "emancipation_proclamation_1863"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 3,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 5,
+      "precision_at_k": 0.6,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "people",
+      "topk": [
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.2,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823",
+        "declaration_independence_1776",
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "monroe_doctrine_1823"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 3,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823",
+        "declaration_independence_1776",
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "monroe_doctrine_1823",
+        "declaration_independence_1776",
+        "constitution_1787"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 5,
+      "k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "monroe_doctrine_1823",
+        "declaration_independence_1776",
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "monroe_doctrine_1823",
+        "declaration_independence_1776",
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.2,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "constitution_1787"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 3,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 3,
+      "k": 5,
+      "precision_at_k": 0.6,
+      "recall_at_k": 0.6,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787",
+        "declaration_independence_1776",
+        "emancipation_proclamation_1863",
+        "monroe_doctrine_1823"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "government",
+      "topk": [
+        "constitution_1787",
+        "emancipation_proclamation_1863",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 5
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.5,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787"
+      ],
+      "total_relevantes": 2
+    },
+    {
+      "hits_topk": 2,
+      "k": 3,
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 2
+    },
+    {
+      "hits_topk": 2,
+      "k": 5,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "arquivista",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 2
+    },
+    {
+      "hits_topk": 1,
+      "k": 1,
+      "precision_at_k": 1.0,
+      "recall_at_k": 0.5,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787"
+      ],
+      "total_relevantes": 2
+    },
+    {
+      "hits_topk": 2,
+      "k": 3,
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 2
+    },
+    {
+      "hits_topk": 2,
+      "k": 5,
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "relevantes": [
+        "bill_of_rights_1789",
+        "constitution_1787"
+      ],
+      "retornados": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "role": "publico",
+      "sem_resultados": false,
+      "termo": "law",
+      "topk": [
+        "constitution_1787",
+        "bill_of_rights_1789"
+      ],
+      "total_relevantes": 2
+    }
+  ]
+}

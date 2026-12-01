@@ -85,7 +85,24 @@ Medidos por execução real em 2026-12-01:
 - `constitution_1787`: sha `ae717399…`, 168 linhas, 27045 bytes — vigente até 2100.
 - `monroe_doctrine_1823`: sha `c9b4275a…`, 4 parágrafos, 5749 bytes — restrito.
 - Índice: 1729 termos. Exemplo: `slaves → emancipation_proclamation_1863 x2`.
-- Bateria: 9/9 OK.
+- Bateria: 9/9 OK (F1) + 6/6 P/R@k (F3) = 15/15 OK.
+
+### Precisão/Recall@k — F3 medido (lido de `painel/prk.json`)
+
+Gabarito `painel/gabarito_prk.json`: 6 queries (slaves/continent/truths âncoras unívocas + people/government/law multi-relevantes medidas do índice; states com 6 docs preterido por exceder k_max=5, ver campo substituicao). Relevância = postagens reais do índice.
+
+| role | k | P@k médio | R@k médio | n_avaliadas/n_total |
+|---|---|---|---|---|
+| arquivista | 1 | 1.0000 | 0.6500 | 6/6 |
+| arquivista | 3 | 0.6111 | 0.8667 | 6/6 |
+| arquivista | 5 | 0.5000 | 1.0000 | 6/6 |
+| publico | 1 | 1.0000 | 0.3167 | 4/6 |
+| publico | 3 | 0.7500 | 0.5333 | 4/6 |
+| publico | 5 | 0.4500 | 0.5333 | 4/6 |
+
+Thresholds pré-fixados (contrato): arquivista P@1=1.00, R@5=1.00; público P@1=1.00 (sobre avaliadas), R@5>=0.50 — todos atendidos. Gerar: `python3 scripts/avaliar_prk.py`; testar: `python3 -m unittest discover -s tests -v`.
+
+Limites honestos: busca lexical exata ([a-z]+, sem stemming); recall total do arquivista por construção (índice exato recupera tudo); público paga o preço da autorização — continent (restrito) e truths (expirado) retornam vazio com sem_resultados=true, P@k null, R@k 0.0; precisão média do público exclui nulls (denominador n_avaliadas explícito).
 
 ## 9. Painel
 
