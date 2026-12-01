@@ -1,0 +1,5943 @@
+{
+  "abdicated": {
+    "declaration_independence_1776": 1
+  },
+  "ability": {
+    "constitution_1787": 1
+  },
+  "abolish": {
+    "declaration_independence_1776": 1
+  },
+  "abolishing": {
+    "declaration_independence_1776": 3
+  },
+  "above": {
+    "emancipation_proclamation_1863": 1
+  },
+  "abr": {
+    "constitution_1787": 1
+  },
+  "abraham": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "abridged": {
+    "amendment_19_1920": 1
+  },
+  "abridging": {
+    "bill_of_rights_1789": 1
+  },
+  "absence": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "absent": {
+    "constitution_1787": 1
+  },
+  "absolute": {
+    "declaration_independence_1776": 3
+  },
+  "absolutely": {
+    "constitution_1787": 1
+  },
+  "absolved": {
+    "declaration_independence_1776": 1
+  },
+  "abstain": {
+    "emancipation_proclamation_1863": 1
+  },
+  "abuse": {
+    "bill_of_rights_1789": 1
+  },
+  "abuses": {
+    "declaration_independence_1776": 1
+  },
+  "acceded": {
+    "monroe_doctrine_1823": 1
+  },
+  "accept": {
+    "constitution_1787": 1
+  },
+  "acceptance": {
+    "constitution_1787": 1
+  },
+  "accomac": {
+    "emancipation_proclamation_1863": 1
+  },
+  "accommodation": {
+    "declaration_independence_1776": 1
+  },
+  "accord": {
+    "monroe_doctrine_1823": 1
+  },
+  "accordance": {
+    "emancipation_proclamation_1863": 1
+  },
+  "according": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 4
+  },
+  "accordingly": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "account": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 1
+  },
+  "accusation": {
+    "bill_of_rights_1789": 1
+  },
+  "accused": {
+    "bill_of_rights_1789": 1
+  },
+  "accustomed": {
+    "declaration_independence_1776": 1
+  },
+  "achieved": {
+    "monroe_doctrine_1823": 1
+  },
+  "acknowledged": {
+    "monroe_doctrine_1823": 1
+  },
+  "acquiesce": {
+    "declaration_independence_1776": 1
+  },
+  "act": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 3
+  },
+  "acts": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "actual": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "actually": {
+    "constitution_1787": 1
+  },
+  "adams": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 2
+  },
+  "added": {
+    "bill_of_rights_1789": 1
+  },
+  "adding": {
+    "constitution_1787": 1
+  },
+  "addition": {
+    "bill_of_rights_1789": 1
+  },
+  "adduced": {
+    "monroe_doctrine_1823": 1
+  },
+  "adhere": {
+    "monroe_doctrine_1823": 1
+  },
+  "adhered": {
+    "monroe_doctrine_1823": 1
+  },
+  "adhering": {
+    "constitution_1787": 1
+  },
+  "adjourn": {
+    "constitution_1787": 3
+  },
+  "adjournment": {
+    "constitution_1787": 3
+  },
+  "administration": {
+    "declaration_independence_1776": 1
+  },
+  "admiralty": {
+    "constitution_1787": 1
+  },
+  "admit": {
+    "constitution_1787": 2
+  },
+  "admitted": {
+    "constitution_1787": 1
+  },
+  "adopt": {
+    "monroe_doctrine_1823": 1
+  },
+  "adopted": {
+    "monroe_doctrine_1823": 1
+  },
+  "adopting": {
+    "bill_of_rights_1789": 1
+  },
+  "adoption": {
+    "constitution_1787": 2
+  },
+  "advice": {
+    "constitution_1787": 2
+  },
+  "affect": {
+    "constitution_1787": 1
+  },
+  "affected": {
+    "declaration_independence_1776": 1
+  },
+  "affecting": {
+    "constitution_1787": 2
+  },
+  "affirm": {
+    "constitution_1787": 1
+  },
+  "affirmation": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "affixed": {
+    "emancipation_proclamation_1863": 1
+  },
+  "aforesaid": {
+    "emancipation_proclamation_1863": 2
+  },
+  "after": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 5,
+    "declaration_independence_1776": 1
+  },
+  "against": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 8,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 5
+  },
+  "age": {
+    "constitution_1787": 3
+  },
+  "ages": {
+    "declaration_independence_1776": 2
+  },
+  "agitated": {
+    "monroe_doctrine_1823": 1
+  },
+  "agree": {
+    "constitution_1787": 1
+  },
+  "agreement": {
+    "constitution_1787": 1
+  },
+  "aid": {
+    "constitution_1787": 1
+  },
+  "alabama": {
+    "emancipation_proclamation_1863": 1
+  },
+  "alexander": {
+    "constitution_1787": 1
+  },
+  "all": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 33,
+    "declaration_independence_1776": 10,
+    "emancipation_proclamation_1863": 5,
+    "monroe_doctrine_1823": 3
+  },
+  "allegiance": {
+    "declaration_independence_1776": 1
+  },
+  "alliance": {
+    "constitution_1787": 1
+  },
+  "alliances": {
+    "declaration_independence_1776": 1
+  },
+  "allied": {
+    "monroe_doctrine_1823": 3
+  },
+  "allowed": {
+    "emancipation_proclamation_1863": 1
+  },
+  "almighty": {
+    "emancipation_proclamation_1863": 1
+  },
+  "alone": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "already": {
+    "declaration_independence_1776": 1
+  },
+  "also": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "alter": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "altering": {
+    "declaration_independence_1776": 1
+  },
+  "always": {
+    "monroe_doctrine_1823": 1
+  },
+  "ambassadors": {
+    "constitution_1787": 4
+  },
+  "amendment": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "amendments": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "america": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "american": {
+    "monroe_doctrine_1823": 1
+  },
+  "amicable": {
+    "monroe_doctrine_1823": 2
+  },
+  "among": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 5,
+    "emancipation_proclamation_1863": 1
+  },
+  "amongst": {
+    "declaration_independence_1776": 1
+  },
+  "amount": {
+    "bill_of_rights_1789": 2,
+    "declaration_independence_1776": 1
+  },
+  "ann": {
+    "emancipation_proclamation_1863": 1
+  },
+  "annihilation": {
+    "declaration_independence_1776": 1
+  },
+  "another": {
+    "constitution_1787": 6,
+    "declaration_independence_1776": 1
+  },
+  "answer": {
+    "bill_of_rights_1789": 1
+  },
+  "answered": {
+    "declaration_independence_1776": 1
+  },
+  "anticipated": {
+    "monroe_doctrine_1823": 1
+  },
+  "anxious": {
+    "monroe_doctrine_1823": 1
+  },
+  "any": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 42,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 5,
+    "monroe_doctrine_1823": 13
+  },
+  "anyone": {
+    "monroe_doctrine_1823": 1
+  },
+  "appealed": {
+    "declaration_independence_1776": 1
+  },
+  "appealing": {
+    "declaration_independence_1776": 1
+  },
+  "appeared": {
+    "monroe_doctrine_1823": 1
+  },
+  "appellate": {
+    "constitution_1787": 1
+  },
+  "application": {
+    "constitution_1787": 2
+  },
+  "appoint": {
+    "constitution_1787": 3
+  },
+  "appointed": {
+    "constitution_1787": 3
+  },
+  "appointment": {
+    "constitution_1787": 2
+  },
+  "appointments": {
+    "constitution_1787": 2
+  },
+  "apportioned": {
+    "constitution_1787": 1
+  },
+  "appropriate": {
+    "amendment_19_1920": 1
+  },
+  "appropriation": {
+    "constitution_1787": 1
+  },
+  "appropriations": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "approve": {
+    "constitution_1787": 1
+  },
+  "approved": {
+    "constitution_1787": 2
+  },
+  "arbitrary": {
+    "declaration_independence_1776": 1
+  },
+  "arising": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "arkansas": {
+    "emancipation_proclamation_1863": 1
+  },
+  "armed": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "armies": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "arming": {
+    "constitution_1787": 1
+  },
+  "arms": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "army": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "arrange": {
+    "monroe_doctrine_1823": 1
+  },
+  "arrangements": {
+    "monroe_doctrine_1823": 1
+  },
+  "arrest": {
+    "constitution_1787": 1
+  },
+  "arsenals": {
+    "constitution_1787": 1
+  },
+  "arthur": {
+    "declaration_independence_1776": 1
+  },
+  "article": {
+    "amendment_19_1920": 3,
+    "bill_of_rights_1789": 14,
+    "constitution_1787": 8
+  },
+  "articles": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 1
+  },
+  "arts": {
+    "constitution_1787": 1
+  },
+  "ascension": {
+    "emancipation_proclamation_1863": 1
+  },
+  "ascertained": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "assemble": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "assembled": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "assent": {
+    "declaration_independence_1776": 4
+  },
+  "asserting": {
+    "monroe_doctrine_1823": 1
+  },
+  "assistance": {
+    "bill_of_rights_1789": 1
+  },
+  "assume": {
+    "declaration_independence_1776": 1
+  },
+  "assumed": {
+    "monroe_doctrine_1823": 1
+  },
+  "assumption": {
+    "emancipation_proclamation_1863": 1
+  },
+  "atlantic": {
+    "monroe_doctrine_1823": 1
+  },
+  "attached": {
+    "monroe_doctrine_1823": 1
+  },
+  "attainder": {
+    "constitution_1787": 3
+  },
+  "attained": {
+    "constitution_1787": 3
+  },
+  "attainted": {
+    "constitution_1787": 1
+  },
+  "attempt": {
+    "monroe_doctrine_1823": 1
+  },
+  "attempts": {
+    "declaration_independence_1776": 1
+  },
+  "attend": {
+    "declaration_independence_1776": 1
+  },
+  "attendance": {
+    "constitution_1787": 2
+  },
+  "attentions": {
+    "declaration_independence_1776": 1
+  },
+  "attest": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "augustus": {
+    "bill_of_rights_1789": 1
+  },
+  "authorities": {
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "authority": {
+    "constitution_1787": 7,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "authorized": {
+    "constitution_1787": 1
+  },
+  "authors": {
+    "constitution_1787": 1
+  },
+  "away": {
+    "declaration_independence_1776": 1
+  },
+  "b": {
+    "constitution_1787": 1
+  },
+  "bail": {
+    "bill_of_rights_1789": 1
+  },
+  "baldwin": {
+    "constitution_1787": 1
+  },
+  "ballot": {
+    "constitution_1787": 3
+  },
+  "bands": {
+    "declaration_independence_1776": 1
+  },
+  "bankruptcies": {
+    "constitution_1787": 1
+  },
+  "barbarous": {
+    "declaration_independence_1776": 1
+  },
+  "bartlett": {
+    "declaration_independence_1776": 1
+  },
+  "bassett": {
+    "constitution_1787": 1
+  },
+  "bear": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "beckley": {
+    "bill_of_rights_1789": 1
+  },
+  "become": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "becomes": {
+    "declaration_independence_1776": 2
+  },
+  "bedford": {
+    "constitution_1787": 1
+  },
+  "been": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 8,
+    "declaration_independence_1776": 4,
+    "monroe_doctrine_1823": 8
+  },
+  "before": {
+    "constitution_1787": 7
+  },
+  "begun": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "behaviour": {
+    "constitution_1787": 2
+  },
+  "behold": {
+    "monroe_doctrine_1823": 1
+  },
+  "being": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 5
+  },
+  "believe": {
+    "monroe_doctrine_1823": 1
+  },
+  "believed": {
+    "emancipation_proclamation_1863": 1
+  },
+  "belonging": {
+    "constitution_1787": 1
+  },
+  "beneficent": {
+    "bill_of_rights_1789": 1
+  },
+  "benefits": {
+    "declaration_independence_1776": 1
+  },
+  "benjamin": {
+    "declaration_independence_1776": 3
+  },
+  "berkley": {
+    "emancipation_proclamation_1863": 1
+  },
+  "bernard": {
+    "emancipation_proclamation_1863": 1
+  },
+  "best": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "between": {
+    "constitution_1787": 10,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "beyond": {
+    "declaration_independence_1776": 1
+  },
+  "bill": {
+    "constitution_1787": 7
+  },
+  "bills": {
+    "constitution_1787": 3
+  },
+  "blair": {
+    "constitution_1787": 1
+  },
+  "blessings": {
+    "constitution_1787": 1
+  },
+  "blood": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "blount": {
+    "constitution_1787": 1
+  },
+  "bodies": {
+    "declaration_independence_1776": 2
+  },
+  "born": {
+    "constitution_1787": 1
+  },
+  "borrow": {
+    "constitution_1787": 1
+  },
+  "both": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 7
+  },
+  "bound": {
+    "constitution_1787": 4
+  },
+  "boundaries": {
+    "declaration_independence_1776": 1
+  },
+  "branch": {
+    "constitution_1787": 1
+  },
+  "braxton": {
+    "declaration_independence_1776": 1
+  },
+  "breach": {
+    "constitution_1787": 1
+  },
+  "brearley": {
+    "constitution_1787": 1
+  },
+  "brethren": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "bribery": {
+    "constitution_1787": 1
+  },
+  "bring": {
+    "declaration_independence_1776": 1
+  },
+  "britain": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "british": {
+    "declaration_independence_1776": 1
+  },
+  "brittish": {
+    "declaration_independence_1776": 1
+  },
+  "broom": {
+    "constitution_1787": 1
+  },
+  "buildings": {
+    "constitution_1787": 1
+  },
+  "burnt": {
+    "declaration_independence_1776": 1
+  },
+  "business": {
+    "constitution_1787": 1
+  },
+  "but": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 22,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "butler": {
+    "constitution_1787": 1
+  },
+  "button": {
+    "declaration_independence_1776": 1
+  },
+  "caesar": {
+    "declaration_independence_1776": 1
+  },
+  "call": {
+    "constitution_1787": 1
+  },
+  "called": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "calling": {
+    "constitution_1787": 1
+  },
+  "can": {
+    "monroe_doctrine_1823": 3
+  },
+  "candid": {
+    "declaration_independence_1776": 1
+  },
+  "candor": {
+    "monroe_doctrine_1823": 1
+  },
+  "cannot": {
+    "constitution_1787": 1
+  },
+  "capital": {
+    "bill_of_rights_1789": 1
+  },
+  "capitation": {
+    "constitution_1787": 1
+  },
+  "captive": {
+    "declaration_independence_1776": 1
+  },
+  "captures": {
+    "constitution_1787": 1
+  },
+  "care": {
+    "constitution_1787": 1
+  },
+  "carolina": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "carried": {
+    "monroe_doctrine_1823": 1
+  },
+  "carroll": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "carrollton": {
+    "declaration_independence_1776": 1
+  },
+  "carrying": {
+    "constitution_1787": 1
+  },
+  "carter": {
+    "declaration_independence_1776": 1
+  },
+  "case": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 7
+  },
+  "cases": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 12,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "cause": {
+    "bill_of_rights_1789": 2,
+    "declaration_independence_1776": 1
+  },
+  "caused": {
+    "emancipation_proclamation_1863": 1
+  },
+  "causes": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "census": {
+    "constitution_1787": 1
+  },
+  "certain": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "certificates": {
+    "constitution_1787": 1
+  },
+  "certify": {
+    "constitution_1787": 1
+  },
+  "cession": {
+    "constitution_1787": 1
+  },
+  "change": {
+    "monroe_doctrine_1823": 2
+  },
+  "changed": {
+    "declaration_independence_1776": 1
+  },
+  "character": {
+    "declaration_independence_1776": 1
+  },
+  "charged": {
+    "constitution_1787": 1
+  },
+  "charles": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "charters": {
+    "declaration_independence_1776": 1
+  },
+  "chase": {
+    "declaration_independence_1776": 1
+  },
+  "cherish": {
+    "monroe_doctrine_1823": 1
+  },
+  "chief": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "choice": {
+    "constitution_1787": 2
+  },
+  "chosen": {
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 1
+  },
+  "chuse": {
+    "constitution_1787": 6
+  },
+  "chusing": {
+    "constitution_1787": 3
+  },
+  "circumstances": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "cities": {
+    "emancipation_proclamation_1863": 1
+  },
+  "citizen": {
+    "constitution_1787": 4
+  },
+  "citizens": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 7,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "city": {
+    "bill_of_rights_1789": 1,
+    "emancipation_proclamation_1863": 3
+  },
+  "civil": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "civilized": {
+    "declaration_independence_1776": 1
+  },
+  "claim": {
+    "constitution_1787": 1
+  },
+  "claiming": {
+    "constitution_1787": 1
+  },
+  "claims": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "clark": {
+    "declaration_independence_1776": 1
+  },
+  "class": {
+    "constitution_1787": 3
+  },
+  "classes": {
+    "constitution_1787": 1
+  },
+  "clauses": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "clear": {
+    "constitution_1787": 1
+  },
+  "clerk": {
+    "bill_of_rights_1789": 1
+  },
+  "clymer": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "coast": {
+    "monroe_doctrine_1823": 1
+  },
+  "coasts": {
+    "declaration_independence_1776": 1
+  },
+  "coin": {
+    "constitution_1787": 5
+  },
+  "collect": {
+    "constitution_1787": 1
+  },
+  "colonies": {
+    "declaration_independence_1776": 4,
+    "monroe_doctrine_1823": 1
+  },
+  "colonization": {
+    "monroe_doctrine_1823": 1
+  },
+  "combined": {
+    "declaration_independence_1776": 1
+  },
+  "comfort": {
+    "constitution_1787": 1
+  },
+  "commander": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "commencement": {
+    "monroe_doctrine_1823": 1
+  },
+  "commerce": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "commission": {
+    "constitution_1787": 1
+  },
+  "commissions": {
+    "constitution_1787": 1
+  },
+  "commit": {
+    "declaration_independence_1776": 1
+  },
+  "committed": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "common": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "compact": {
+    "constitution_1787": 1
+  },
+  "comparative": {
+    "monroe_doctrine_1823": 1
+  },
+  "compel": {
+    "constitution_1787": 1
+  },
+  "compelled": {
+    "bill_of_rights_1789": 1
+  },
+  "compensation": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3
+  },
+  "competent": {
+    "monroe_doctrine_1823": 1
+  },
+  "compleat": {
+    "declaration_independence_1776": 1
+  },
+  "compliance": {
+    "declaration_independence_1776": 1
+  },
+  "comport": {
+    "monroe_doctrine_1823": 1
+  },
+  "composed": {
+    "constitution_1787": 2
+  },
+  "compulsory": {
+    "bill_of_rights_1789": 1
+  },
+  "concerned": {
+    "constitution_1787": 1
+  },
+  "concerning": {
+    "constitution_1787": 1
+  },
+  "concerns": {
+    "monroe_doctrine_1823": 2
+  },
+  "conclude": {
+    "declaration_independence_1776": 1
+  },
+  "conclusive": {
+    "emancipation_proclamation_1863": 1
+  },
+  "concur": {
+    "constitution_1787": 2
+  },
+  "concurrence": {
+    "constitution_1787": 3
+  },
+  "concurring": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1
+  },
+  "condition": {
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "conditions": {
+    "declaration_independence_1776": 2
+  },
+  "conducted": {
+    "monroe_doctrine_1823": 1
+  },
+  "confederation": {
+    "constitution_1787": 2
+  },
+  "confession": {
+    "constitution_1787": 1
+  },
+  "confidence": {
+    "bill_of_rights_1789": 1
+  },
+  "confronted": {
+    "bill_of_rights_1789": 1
+  },
+  "congress": {
+    "amendment_19_1920": 2,
+    "bill_of_rights_1789": 6,
+    "constitution_1787": 29,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "conjured": {
+    "declaration_independence_1776": 1
+  },
+  "connected": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "connecticut": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "connection": {
+    "declaration_independence_1776": 1
+  },
+  "connections": {
+    "declaration_independence_1776": 1
+  },
+  "consanguinity": {
+    "declaration_independence_1776": 1
+  },
+  "consent": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 10,
+    "declaration_independence_1776": 3
+  },
+  "consequence": {
+    "constitution_1787": 3
+  },
+  "consider": {
+    "monroe_doctrine_1823": 2
+  },
+  "considerate": {
+    "emancipation_proclamation_1863": 1
+  },
+  "consideration": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "considered": {
+    "monroe_doctrine_1823": 1
+  },
+  "consist": {
+    "constitution_1787": 3
+  },
+  "conspicuously": {
+    "monroe_doctrine_1823": 1
+  },
+  "constitute": {
+    "constitution_1787": 2
+  },
+  "constitution": {
+    "amendment_19_1920": 2,
+    "bill_of_rights_1789": 8,
+    "constitution_1787": 14,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "constrained": {
+    "declaration_independence_1776": 1
+  },
+  "constrains": {
+    "declaration_independence_1776": 1
+  },
+  "construed": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "consuls": {
+    "constitution_1787": 3
+  },
+  "containing": {
+    "emancipation_proclamation_1863": 1
+  },
+  "continent": {
+    "monroe_doctrine_1823": 2
+  },
+  "continents": {
+    "monroe_doctrine_1823": 2
+  },
+  "continuance": {
+    "constitution_1787": 2
+  },
+  "continue": {
+    "monroe_doctrine_1823": 1
+  },
+  "contract": {
+    "declaration_independence_1776": 1
+  },
+  "contracted": {
+    "constitution_1787": 1
+  },
+  "contracts": {
+    "constitution_1787": 1
+  },
+  "contrary": {
+    "constitution_1787": 1
+  },
+  "controlling": {
+    "monroe_doctrine_1823": 1
+  },
+  "controul": {
+    "constitution_1787": 1
+  },
+  "controversies": {
+    "constitution_1787": 2
+  },
+  "controversy": {
+    "bill_of_rights_1789": 1
+  },
+  "convene": {
+    "constitution_1787": 1
+  },
+  "convened": {
+    "constitution_1787": 1
+  },
+  "convention": {
+    "constitution_1787": 2
+  },
+  "conventions": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "convicted": {
+    "constitution_1787": 3
+  },
+  "conviction": {
+    "constitution_1787": 1
+  },
+  "convulsions": {
+    "declaration_independence_1776": 1
+  },
+  "corpus": {
+    "constitution_1787": 1
+  },
+  "correspondence": {
+    "declaration_independence_1776": 1
+  },
+  "corresponding": {
+    "monroe_doctrine_1823": 1
+  },
+  "corruption": {
+    "constitution_1787": 1
+  },
+  "cotesworth": {
+    "constitution_1787": 1
+  },
+  "could": {
+    "monroe_doctrine_1823": 1
+  },
+  "counsel": {
+    "bill_of_rights_1789": 1
+  },
+  "counted": {
+    "constitution_1787": 1
+  },
+  "counterfeiting": {
+    "constitution_1787": 1
+  },
+  "countervailing": {
+    "emancipation_proclamation_1863": 1
+  },
+  "counties": {
+    "emancipation_proclamation_1863": 2
+  },
+  "countries": {
+    "monroe_doctrine_1823": 1
+  },
+  "country": {
+    "declaration_independence_1776": 1
+  },
+  "course": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "court": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6
+  },
+  "courts": {
+    "constitution_1787": 3
+  },
+  "created": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "creator": {
+    "declaration_independence_1776": 1
+  },
+  "credit": {
+    "constitution_1787": 3
+  },
+  "crime": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 2
+  },
+  "crimes": {
+    "constitution_1787": 3
+  },
+  "criminal": {
+    "bill_of_rights_1789": 2
+  },
+  "crown": {
+    "declaration_independence_1776": 1
+  },
+  "cruel": {
+    "bill_of_rights_1789": 1
+  },
+  "cruelty": {
+    "declaration_independence_1776": 1
+  },
+  "cultivate": {
+    "monroe_doctrine_1823": 2
+  },
+  "current": {
+    "constitution_1787": 1
+  },
+  "cutting": {
+    "declaration_independence_1776": 1
+  },
+  "dan": {
+    "constitution_1787": 1
+  },
+  "danger": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "dangerous": {
+    "monroe_doctrine_1823": 1
+  },
+  "dangers": {
+    "declaration_independence_1776": 1
+  },
+  "danl": {
+    "constitution_1787": 1
+  },
+  "david": {
+    "constitution_1787": 1
+  },
+  "day": {
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 8
+  },
+  "days": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "dayton": {
+    "constitution_1787": 1
+  },
+  "de": {
+    "monroe_doctrine_1823": 1
+  },
+  "deaf": {
+    "declaration_independence_1776": 1
+  },
+  "death": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "debate": {
+    "constitution_1787": 1
+  },
+  "debts": {
+    "constitution_1787": 3
+  },
+  "december": {
+    "constitution_1787": 1
+  },
+  "decent": {
+    "declaration_independence_1776": 1
+  },
+  "declaration": {
+    "declaration_independence_1776": 2
+  },
+  "declaratory": {
+    "bill_of_rights_1789": 1
+  },
+  "declare": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "declared": {
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "declaring": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "deem": {
+    "constitution_1787": 1
+  },
+  "deemed": {
+    "emancipation_proclamation_1863": 1
+  },
+  "defence": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "defend": {
+    "constitution_1787": 1
+  },
+  "defense": {
+    "monroe_doctrine_1823": 2
+  },
+  "define": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "delaware": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "delay": {
+    "constitution_1787": 1
+  },
+  "delegated": {
+    "bill_of_rights_1789": 1
+  },
+  "delivered": {
+    "constitution_1787": 2
+  },
+  "demand": {
+    "constitution_1787": 1
+  },
+  "denied": {
+    "amendment_19_1920": 1
+  },
+  "denounces": {
+    "declaration_independence_1776": 1
+  },
+  "deny": {
+    "bill_of_rights_1789": 1
+  },
+  "department": {
+    "constitution_1787": 1
+  },
+  "departments": {
+    "constitution_1787": 2
+  },
+  "dependencies": {
+    "monroe_doctrine_1823": 1
+  },
+  "dependent": {
+    "declaration_independence_1776": 1
+  },
+  "depository": {
+    "declaration_independence_1776": 1
+  },
+  "deprived": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "depriving": {
+    "declaration_independence_1776": 1
+  },
+  "deputy": {
+    "constitution_1787": 1
+  },
+  "derive": {
+    "monroe_doctrine_1823": 1
+  },
+  "deriving": {
+    "declaration_independence_1776": 1
+  },
+  "describing": {
+    "bill_of_rights_1789": 1
+  },
+  "design": {
+    "declaration_independence_1776": 1
+  },
+  "designate": {
+    "emancipation_proclamation_1863": 2
+  },
+  "designated": {
+    "emancipation_proclamation_1863": 3
+  },
+  "desire": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "desirous": {
+    "monroe_doctrine_1823": 1
+  },
+  "desolation": {
+    "declaration_independence_1776": 1
+  },
+  "despotism": {
+    "declaration_independence_1776": 1
+  },
+  "destiny": {
+    "monroe_doctrine_1823": 1
+  },
+  "destroyed": {
+    "declaration_independence_1776": 1
+  },
+  "destruction": {
+    "declaration_independence_1776": 1
+  },
+  "destructive": {
+    "declaration_independence_1776": 1
+  },
+  "determine": {
+    "constitution_1787": 2
+  },
+  "determined": {
+    "constitution_1787": 2
+  },
+  "devolve": {
+    "constitution_1787": 1
+  },
+  "devoted": {
+    "monroe_doctrine_1823": 1
+  },
+  "dickinson": {
+    "constitution_1787": 1
+  },
+  "dictate": {
+    "declaration_independence_1776": 1
+  },
+  "differ": {
+    "monroe_doctrine_1823": 1
+  },
+  "difference": {
+    "monroe_doctrine_1823": 1
+  },
+  "different": {
+    "constitution_1787": 3,
+    "monroe_doctrine_1823": 3
+  },
+  "diminished": {
+    "constitution_1787": 2
+  },
+  "direct": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1
+  },
+  "directed": {
+    "constitution_1787": 3
+  },
+  "disability": {
+    "constitution_1787": 1
+  },
+  "disagreement": {
+    "constitution_1787": 1
+  },
+  "disapproved": {
+    "constitution_1787": 1
+  },
+  "disavow": {
+    "declaration_independence_1776": 1
+  },
+  "discharge": {
+    "constitution_1787": 1
+  },
+  "discharged": {
+    "constitution_1787": 1
+  },
+  "discipline": {
+    "constitution_1787": 1
+  },
+  "disciplining": {
+    "constitution_1787": 1
+  },
+  "discoveries": {
+    "constitution_1787": 1
+  },
+  "discussions": {
+    "monroe_doctrine_1823": 1
+  },
+  "disorderly": {
+    "constitution_1787": 1
+  },
+  "disparage": {
+    "bill_of_rights_1789": 1
+  },
+  "dispose": {
+    "constitution_1787": 1
+  },
+  "disposed": {
+    "declaration_independence_1776": 1
+  },
+  "disposition": {
+    "monroe_doctrine_1823": 1
+  },
+  "disqualification": {
+    "constitution_1787": 1
+  },
+  "dissolutions": {
+    "declaration_independence_1776": 1
+  },
+  "dissolve": {
+    "declaration_independence_1776": 1
+  },
+  "dissolved": {
+    "declaration_independence_1776": 2
+  },
+  "distance": {
+    "monroe_doctrine_1823": 1
+  },
+  "distant": {
+    "declaration_independence_1776": 1
+  },
+  "district": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "districts": {
+    "declaration_independence_1776": 1
+  },
+  "divided": {
+    "constitution_1787": 2
+  },
+  "divine": {
+    "declaration_independence_1776": 1
+  },
+  "do": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 4,
+    "monroe_doctrine_1823": 1
+  },
+  "dobbs": {
+    "constitution_1787": 1
+  },
+  "dock": {
+    "constitution_1787": 1
+  },
+  "does": {
+    "monroe_doctrine_1823": 1
+  },
+  "dollars": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "domestic": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "done": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "drawn": {
+    "constitution_1787": 1
+  },
+  "due": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "during": {
+    "constitution_1787": 12
+  },
+  "duties": {
+    "constitution_1787": 7
+  },
+  "duty": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "each": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 19,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "early": {
+    "monroe_doctrine_1823": 1
+  },
+  "earth": {
+    "declaration_independence_1776": 1
+  },
+  "eat": {
+    "declaration_independence_1776": 1
+  },
+  "edward": {
+    "declaration_independence_1776": 1
+  },
+  "effect": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "effects": {
+    "bill_of_rights_1789": 1
+  },
+  "effort": {
+    "monroe_doctrine_1823": 1
+  },
+  "efforts": {
+    "emancipation_proclamation_1863": 1
+  },
+  "eight": {
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 5
+  },
+  "eighth": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "eighty": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "either": {
+    "constitution_1787": 5,
+    "monroe_doctrine_1823": 1
+  },
+  "elbridge": {
+    "declaration_independence_1776": 1
+  },
+  "elected": {
+    "constitution_1787": 6,
+    "declaration_independence_1776": 1
+  },
+  "election": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "elections": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "elector": {
+    "constitution_1787": 1
+  },
+  "electors": {
+    "constitution_1787": 7
+  },
+  "eleventh": {
+    "bill_of_rights_1789": 1
+  },
+  "eligible": {
+    "constitution_1787": 2
+  },
+  "elizabeth": {
+    "emancipation_proclamation_1863": 1
+  },
+  "ellery": {
+    "declaration_independence_1776": 1
+  },
+  "emigration": {
+    "declaration_independence_1776": 1
+  },
+  "eminently": {
+    "monroe_doctrine_1823": 1
+  },
+  "emit": {
+    "constitution_1787": 1
+  },
+  "emolument": {
+    "constitution_1787": 2
+  },
+  "emoluments": {
+    "constitution_1787": 1
+  },
+  "emperor": {
+    "monroe_doctrine_1823": 2
+  },
+  "employed": {
+    "constitution_1787": 1
+  },
+  "encourage": {
+    "declaration_independence_1776": 1
+  },
+  "encreased": {
+    "constitution_1787": 2
+  },
+  "end": {
+    "constitution_1787": 1
+  },
+  "endangering": {
+    "monroe_doctrine_1823": 1
+  },
+  "endeavoured": {
+    "declaration_independence_1776": 2
+  },
+  "endowed": {
+    "declaration_independence_1776": 1
+  },
+  "ends": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "enemies": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "enforce": {
+    "amendment_19_1920": 1
+  },
+  "engage": {
+    "constitution_1787": 1
+  },
+  "engagements": {
+    "constitution_1787": 1
+  },
+  "english": {
+    "declaration_independence_1776": 1
+  },
+  "enjoin": {
+    "emancipation_proclamation_1863": 1
+  },
+  "enjoy": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "enjoyed": {
+    "monroe_doctrine_1823": 1
+  },
+  "enlarging": {
+    "declaration_independence_1776": 1
+  },
+  "enlightened": {
+    "monroe_doctrine_1823": 2
+  },
+  "ensure": {
+    "bill_of_rights_1789": 1
+  },
+  "enter": {
+    "constitution_1787": 5
+  },
+  "entered": {
+    "constitution_1787": 3
+  },
+  "entitle": {
+    "declaration_independence_1776": 1
+  },
+  "entitled": {
+    "constitution_1787": 3
+  },
+  "enumeration": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3
+  },
+  "equal": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 2
+  },
+  "equally": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "equity": {
+    "constitution_1787": 1
+  },
+  "erazure": {
+    "constitution_1787": 1
+  },
+  "erected": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "erection": {
+    "constitution_1787": 1
+  },
+  "escaping": {
+    "constitution_1787": 1
+  },
+  "essentially": {
+    "monroe_doctrine_1823": 1
+  },
+  "establish": {
+    "constitution_1787": 5,
+    "declaration_independence_1776": 1
+  },
+  "established": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "establishing": {
+    "declaration_independence_1776": 2
+  },
+  "establishment": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "europe": {
+    "monroe_doctrine_1823": 2
+  },
+  "european": {
+    "monroe_doctrine_1823": 4
+  },
+  "even": {
+    "monroe_doctrine_1823": 1
+  },
+  "events": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "ever": {
+    "constitution_1787": 1
+  },
+  "every": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 11,
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "evidence": {
+    "emancipation_proclamation_1863": 1
+  },
+  "evident": {
+    "declaration_independence_1776": 1
+  },
+  "evils": {
+    "declaration_independence_1776": 1
+  },
+  "evinces": {
+    "declaration_independence_1776": 1
+  },
+  "ex": {
+    "constitution_1787": 2
+  },
+  "examined": {
+    "bill_of_rights_1789": 1
+  },
+  "example": {
+    "declaration_independence_1776": 1
+  },
+  "exceed": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "exceeding": {
+    "constitution_1787": 2
+  },
+  "except": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8,
+    "emancipation_proclamation_1863": 2
+  },
+  "excepted": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "excepting": {
+    "constitution_1787": 1
+  },
+  "exceptions": {
+    "constitution_1787": 1
+  },
+  "excessive": {
+    "bill_of_rights_1789": 2
+  },
+  "excises": {
+    "constitution_1787": 2
+  },
+  "excited": {
+    "declaration_independence_1776": 1
+  },
+  "excluding": {
+    "constitution_1787": 1
+  },
+  "exclusive": {
+    "constitution_1787": 2
+  },
+  "execute": {
+    "constitution_1787": 2
+  },
+  "executed": {
+    "constitution_1787": 1
+  },
+  "executing": {
+    "constitution_1787": 1
+  },
+  "execution": {
+    "constitution_1787": 2
+  },
+  "executioners": {
+    "declaration_independence_1776": 1
+  },
+  "executive": {
+    "constitution_1787": 7,
+    "emancipation_proclamation_1863": 3
+  },
+  "exercise": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "existing": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "exists": {
+    "monroe_doctrine_1823": 1
+  },
+  "expedient": {
+    "constitution_1787": 1
+  },
+  "expel": {
+    "constitution_1787": 1
+  },
+  "expenditures": {
+    "constitution_1787": 1
+  },
+  "experience": {
+    "declaration_independence_1776": 1
+  },
+  "expiration": {
+    "constitution_1787": 3
+  },
+  "expire": {
+    "constitution_1787": 1
+  },
+  "exported": {
+    "constitution_1787": 1
+  },
+  "exports": {
+    "constitution_1787": 2
+  },
+  "exposed": {
+    "declaration_independence_1776": 1
+  },
+  "expressed": {
+    "bill_of_rights_1789": 1
+  },
+  "extend": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "extending": {
+    "bill_of_rights_1789": 1
+  },
+  "extent": {
+    "monroe_doctrine_1823": 1
+  },
+  "extraordinary": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "fact": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "facto": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "facts": {
+    "declaration_independence_1776": 1
+  },
+  "faith": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "faithfully": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "fall": {
+    "declaration_independence_1776": 1
+  },
+  "far": {
+    "monroe_doctrine_1823": 1
+  },
+  "fatiguing": {
+    "declaration_independence_1776": 1
+  },
+  "favor": {
+    "bill_of_rights_1789": 1,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "felicity": {
+    "monroe_doctrine_1823": 1
+  },
+  "fellow": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "felonies": {
+    "constitution_1787": 1
+  },
+  "felony": {
+    "constitution_1787": 2
+  },
+  "few": {
+    "constitution_1787": 1
+  },
+  "fifteenth": {
+    "constitution_1787": 1
+  },
+  "fifth": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "fifths": {
+    "constitution_1787": 1
+  },
+  "fifty": {
+    "bill_of_rights_1789": 1
+  },
+  "fill": {
+    "constitution_1787": 3
+  },
+  "fines": {
+    "bill_of_rights_1789": 1
+  },
+  "firm": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "firmness": {
+    "declaration_independence_1776": 1
+  },
+  "first": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 9,
+    "emancipation_proclamation_1863": 5
+  },
+  "fit": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "fitzsimons": {
+    "constitution_1787": 1
+  },
+  "five": {
+    "constitution_1787": 6
+  },
+  "fix": {
+    "constitution_1787": 1
+  },
+  "fled": {
+    "constitution_1787": 1
+  },
+  "flee": {
+    "constitution_1787": 1
+  },
+  "florida": {
+    "emancipation_proclamation_1863": 1
+  },
+  "floyd": {
+    "declaration_independence_1776": 1
+  },
+  "following": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "follows": {
+    "constitution_1787": 1
+  },
+  "forbidden": {
+    "declaration_independence_1776": 1
+  },
+  "force": {
+    "monroe_doctrine_1823": 1
+  },
+  "forces": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "foregoing": {
+    "constitution_1787": 1
+  },
+  "foreign": {
+    "constitution_1787": 5,
+    "declaration_independence_1776": 2
+  },
+  "foreigners": {
+    "declaration_independence_1776": 1
+  },
+  "forever": {
+    "emancipation_proclamation_1863": 1
+  },
+  "forfeiture": {
+    "constitution_1787": 1
+  },
+  "form": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "formed": {
+    "constitution_1787": 2
+  },
+  "former": {
+    "declaration_independence_1776": 1
+  },
+  "formidable": {
+    "declaration_independence_1776": 1
+  },
+  "forms": {
+    "declaration_independence_1776": 2
+  },
+  "forth": {
+    "constitution_1787": 1
+  },
+  "forts": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "fortunes": {
+    "declaration_independence_1776": 1
+  },
+  "forty": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "found": {
+    "constitution_1787": 1
+  },
+  "foundation": {
+    "declaration_independence_1776": 1
+  },
+  "four": {
+    "constitution_1787": 2
+  },
+  "fourteen": {
+    "constitution_1787": 1
+  },
+  "fourth": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3
+  },
+  "fourths": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "francis": {
+    "declaration_independence_1776": 3
+  },
+  "frank": {
+    "monroe_doctrine_1823": 1
+  },
+  "franklin": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "frederick": {
+    "bill_of_rights_1789": 1
+  },
+  "free": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 4,
+    "emancipation_proclamation_1863": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "freedom": {
+    "bill_of_rights_1789": 1,
+    "emancipation_proclamation_1863": 3
+  },
+  "friendly": {
+    "monroe_doctrine_1823": 3
+  },
+  "friends": {
+    "declaration_independence_1776": 2
+  },
+  "friendship": {
+    "monroe_doctrine_1823": 1
+  },
+  "from": {
+    "constitution_1787": 25,
+    "declaration_independence_1776": 6,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 7
+  },
+  "frontiers": {
+    "declaration_independence_1776": 1
+  },
+  "full": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "fundamentally": {
+    "declaration_independence_1776": 1
+  },
+  "further": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "future": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "g": {
+    "constitution_1787": 1
+  },
+  "garrison": {
+    "emancipation_proclamation_1863": 1
+  },
+  "general": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "geo": {
+    "constitution_1787": 2
+  },
+  "george": {
+    "declaration_independence_1776": 6
+  },
+  "georgia": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "gerry": {
+    "declaration_independence_1776": 1
+  },
+  "gilman": {
+    "constitution_1787": 1
+  },
+  "give": {
+    "constitution_1787": 2
+  },
+  "given": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "giving": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "globe": {
+    "monroe_doctrine_1823": 2
+  },
+  "god": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "going": {
+    "constitution_1787": 1
+  },
+  "gold": {
+    "constitution_1787": 1
+  },
+  "good": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "gorham": {
+    "constitution_1787": 1
+  },
+  "gouv": {
+    "constitution_1787": 1
+  },
+  "governed": {
+    "declaration_independence_1776": 1
+  },
+  "governing": {
+    "constitution_1787": 1
+  },
+  "government": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 5,
+    "declaration_independence_1776": 6,
+    "emancipation_proclamation_1863": 3,
+    "monroe_doctrine_1823": 7
+  },
+  "governments": {
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 5
+  },
+  "governors": {
+    "declaration_independence_1776": 1
+  },
+  "gracious": {
+    "emancipation_proclamation_1863": 1
+  },
+  "grand": {
+    "bill_of_rights_1789": 1
+  },
+  "grant": {
+    "constitution_1787": 4
+  },
+  "granted": {
+    "constitution_1787": 2
+  },
+  "granting": {
+    "constitution_1787": 1
+  },
+  "grants": {
+    "constitution_1787": 1
+  },
+  "great": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 4
+  },
+  "greatest": {
+    "constitution_1787": 2
+  },
+  "grievances": {
+    "bill_of_rights_1789": 1
+  },
+  "ground": {
+    "bill_of_rights_1789": 1
+  },
+  "guarantee": {
+    "constitution_1787": 1
+  },
+  "guards": {
+    "declaration_independence_1776": 1
+  },
+  "gunning": {
+    "constitution_1787": 1
+  },
+  "gwinnett": {
+    "declaration_independence_1776": 1
+  },
+  "h": {
+    "emancipation_proclamation_1863": 1
+  },
+  "habeas": {
+    "constitution_1787": 1
+  },
+  "had": {
+    "constitution_1787": 1
+  },
+  "hall": {
+    "declaration_independence_1776": 1
+  },
+  "hamilton": {
+    "constitution_1787": 1
+  },
+  "hampshire": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2
+  },
+  "hancock": {
+    "declaration_independence_1776": 1
+  },
+  "hand": {
+    "emancipation_proclamation_1863": 1
+  },
+  "hands": {
+    "declaration_independence_1776": 1
+  },
+  "happen": {
+    "constitution_1787": 3
+  },
+  "happiness": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "harrass": {
+    "declaration_independence_1776": 1
+  },
+  "harrison": {
+    "declaration_independence_1776": 1
+  },
+  "hart": {
+    "declaration_independence_1776": 1
+  },
+  "has": {
+    "declaration_independence_1776": 20,
+    "monroe_doctrine_1823": 6
+  },
+  "hath": {
+    "declaration_independence_1776": 1
+  },
+  "have": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 30,
+    "declaration_independence_1776": 11,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 15
+  },
+  "having": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1
+  },
+  "he": {
+    "constitution_1787": 25,
+    "declaration_independence_1776": 19
+  },
+  "head": {
+    "declaration_independence_1776": 1
+  },
+  "heads": {
+    "constitution_1787": 1
+  },
+  "held": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "hemisphere": {
+    "monroe_doctrine_1823": 2
+  },
+  "henceforth": {
+    "monroe_doctrine_1823": 1
+  },
+  "henceforward": {
+    "emancipation_proclamation_1863": 1
+  },
+  "henry": {
+    "declaration_independence_1776": 1
+  },
+  "here": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "hereby": {
+    "emancipation_proclamation_1863": 1
+  },
+  "herein": {
+    "constitution_1787": 3
+  },
+  "hereunto": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "hewes": {
+    "declaration_independence_1776": 1
+  },
+  "heyward": {
+    "declaration_independence_1776": 1
+  },
+  "high": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "highest": {
+    "constitution_1787": 1
+  },
+  "him": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "himself": {
+    "bill_of_rights_1789": 1
+  },
+  "his": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 6,
+    "declaration_independence_1776": 9,
+    "monroe_doctrine_1823": 2
+  },
+  "history": {
+    "declaration_independence_1776": 2
+  },
+  "hither": {
+    "declaration_independence_1776": 2
+  },
+  "hold": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 3
+  },
+  "holding": {
+    "constitution_1787": 4
+  },
+  "honor": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "hooper": {
+    "declaration_independence_1776": 1
+  },
+  "hope": {
+    "monroe_doctrine_1823": 1
+  },
+  "hopkins": {
+    "declaration_independence_1776": 1
+  },
+  "hopkinson": {
+    "declaration_independence_1776": 1
+  },
+  "house": {
+    "amendment_19_1920": 2,
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 23
+  },
+  "houses": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 5,
+    "declaration_independence_1776": 1
+  },
+  "hu": {
+    "constitution_1787": 1
+  },
+  "human": {
+    "declaration_independence_1776": 1
+  },
+  "humble": {
+    "declaration_independence_1776": 1
+  },
+  "hundred": {
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 3,
+    "emancipation_proclamation_1863": 5
+  },
+  "huntington": {
+    "declaration_independence_1776": 1
+  },
+  "i": {
+    "constitution_1787": 3,
+    "emancipation_proclamation_1863": 7
+  },
+  "if": {
+    "constitution_1787": 11,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "ii": {
+    "constitution_1787": 1
+  },
+  "iii": {
+    "constitution_1787": 1
+  },
+  "immediate": {
+    "declaration_independence_1776": 1
+  },
+  "immediately": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "imminent": {
+    "constitution_1787": 1
+  },
+  "immunities": {
+    "constitution_1787": 1
+  },
+  "impairing": {
+    "constitution_1787": 1
+  },
+  "impartial": {
+    "bill_of_rights_1789": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "impeachment": {
+    "constitution_1787": 5
+  },
+  "impeachments": {
+    "constitution_1787": 1
+  },
+  "impel": {
+    "declaration_independence_1776": 1
+  },
+  "imperial": {
+    "monroe_doctrine_1823": 2
+  },
+  "importance": {
+    "declaration_independence_1776": 1
+  },
+  "important": {
+    "monroe_doctrine_1823": 1
+  },
+  "importation": {
+    "constitution_1787": 2
+  },
+  "imports": {
+    "constitution_1787": 2
+  },
+  "imposed": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "imposing": {
+    "declaration_independence_1776": 1
+  },
+  "impossible": {
+    "monroe_doctrine_1823": 2
+  },
+  "imposts": {
+    "constitution_1787": 4
+  },
+  "improve": {
+    "monroe_doctrine_1823": 1
+  },
+  "inability": {
+    "constitution_1787": 2
+  },
+  "incapable": {
+    "declaration_independence_1776": 1
+  },
+  "included": {
+    "constitution_1787": 1
+  },
+  "including": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 4
+  },
+  "indeed": {
+    "declaration_independence_1776": 1
+  },
+  "independance": {
+    "constitution_1787": 1
+  },
+  "independence": {
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "independent": {
+    "declaration_independence_1776": 4,
+    "monroe_doctrine_1823": 2
+  },
+  "indian": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "indians": {
+    "constitution_1787": 1
+  },
+  "indictment": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "indifference": {
+    "monroe_doctrine_1823": 1
+  },
+  "indispensable": {
+    "monroe_doctrine_1823": 1
+  },
+  "inestimable": {
+    "declaration_independence_1776": 1
+  },
+  "inevitably": {
+    "declaration_independence_1776": 1
+  },
+  "infamous": {
+    "bill_of_rights_1789": 1
+  },
+  "inferior": {
+    "constitution_1787": 4
+  },
+  "inflicted": {
+    "bill_of_rights_1789": 1
+  },
+  "information": {
+    "constitution_1787": 1
+  },
+  "informed": {
+    "bill_of_rights_1789": 1
+  },
+  "infringed": {
+    "bill_of_rights_1789": 1
+  },
+  "ingersoll": {
+    "constitution_1787": 1
+  },
+  "inhabitant": {
+    "constitution_1787": 3
+  },
+  "inhabitants": {
+    "declaration_independence_1776": 2
+  },
+  "injuries": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "injury": {
+    "declaration_independence_1776": 1
+  },
+  "inspection": {
+    "constitution_1787": 1
+  },
+  "instances": {
+    "monroe_doctrine_1823": 1
+  },
+  "institute": {
+    "declaration_independence_1776": 1
+  },
+  "instituted": {
+    "declaration_independence_1776": 1
+  },
+  "institution": {
+    "bill_of_rights_1789": 1
+  },
+  "instructions": {
+    "monroe_doctrine_1823": 1
+  },
+  "instrument": {
+    "declaration_independence_1776": 1
+  },
+  "insure": {
+    "constitution_1787": 1
+  },
+  "insurrections": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "intentions": {
+    "declaration_independence_1776": 1
+  },
+  "intents": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "intercourse": {
+    "monroe_doctrine_1823": 1
+  },
+  "interest": {
+    "monroe_doctrine_1823": 1
+  },
+  "interested": {
+    "monroe_doctrine_1823": 2
+  },
+  "interests": {
+    "monroe_doctrine_1823": 2
+  },
+  "interfere": {
+    "monroe_doctrine_1823": 2
+  },
+  "interfered": {
+    "monroe_doctrine_1823": 1
+  },
+  "interlined": {
+    "constitution_1787": 3
+  },
+  "internal": {
+    "monroe_doctrine_1823": 2
+  },
+  "interposed": {
+    "monroe_doctrine_1823": 1
+  },
+  "interposition": {
+    "monroe_doctrine_1823": 3
+  },
+  "interrupt": {
+    "declaration_independence_1776": 1
+  },
+  "intervened": {
+    "bill_of_rights_1789": 1
+  },
+  "into": {
+    "constitution_1787": 8,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "introducing": {
+    "declaration_independence_1776": 1
+  },
+  "invaded": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "invariably": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "invasion": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "invasions": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "inventors": {
+    "constitution_1787": 1
+  },
+  "invested": {
+    "declaration_independence_1776": 1
+  },
+  "invoke": {
+    "emancipation_proclamation_1863": 1
+  },
+  "involved": {
+    "monroe_doctrine_1823": 1
+  },
+  "island": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "issue": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "issued": {
+    "emancipation_proclamation_1863": 2
+  },
+  "its": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 7,
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "iv": {
+    "constitution_1787": 1
+  },
+  "j": {
+    "constitution_1787": 1
+  },
+  "jackson": {
+    "constitution_1787": 1
+  },
+  "jaco": {
+    "constitution_1787": 1
+  },
+  "james": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "january": {
+    "emancipation_proclamation_1863": 4
+  },
+  "jared": {
+    "constitution_1787": 1
+  },
+  "jefferson": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "jenifer": {
+    "constitution_1787": 1
+  },
+  "jeopardy": {
+    "bill_of_rights_1789": 1
+  },
+  "jersey": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "john": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3,
+    "declaration_independence_1776": 6,
+    "emancipation_proclamation_1863": 1
+  },
+  "johnson": {
+    "constitution_1787": 1
+  },
+  "jona": {
+    "constitution_1787": 1
+  },
+  "joseph": {
+    "declaration_independence_1776": 1
+  },
+  "josiah": {
+    "declaration_independence_1776": 1
+  },
+  "journal": {
+    "constitution_1787": 4
+  },
+  "jr": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 3
+  },
+  "judge": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "judged": {
+    "monroe_doctrine_1823": 1
+  },
+  "judgement": {
+    "monroe_doctrine_1823": 1
+  },
+  "judges": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "judgment": {
+    "constitution_1787": 3,
+    "emancipation_proclamation_1863": 1
+  },
+  "judicial": {
+    "constitution_1787": 4
+  },
+  "judiciary": {
+    "declaration_independence_1776": 1
+  },
+  "july": {
+    "declaration_independence_1776": 1
+  },
+  "jun": {
+    "constitution_1787": 1
+  },
+  "junction": {
+    "constitution_1787": 1
+  },
+  "jurisdiction": {
+    "constitution_1787": 5,
+    "declaration_independence_1776": 2
+  },
+  "jury": {
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "just": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "justice": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 1
+  },
+  "keep": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "kept": {
+    "declaration_independence_1776": 1
+  },
+  "kind": {
+    "constitution_1787": 1
+  },
+  "kindred": {
+    "declaration_independence_1776": 1
+  },
+  "king": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "known": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "labor": {
+    "emancipation_proclamation_1863": 1
+  },
+  "labour": {
+    "constitution_1787": 3
+  },
+  "lafourche": {
+    "emancipation_proclamation_1863": 1
+  },
+  "laid": {
+    "constitution_1787": 3
+  },
+  "land": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "lands": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "langdon": {
+    "constitution_1787": 1
+  },
+  "large": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 4
+  },
+  "last": {
+    "monroe_doctrine_1823": 1
+  },
+  "late": {
+    "monroe_doctrine_1823": 1
+  },
+  "law": {
+    "bill_of_rights_1789": 7,
+    "constitution_1787": 23
+  },
+  "laws": {
+    "constitution_1787": 11,
+    "declaration_independence_1776": 9
+  },
+  "lay": {
+    "constitution_1787": 3
+  },
+  "laying": {
+    "declaration_independence_1776": 1
+  },
+  "least": {
+    "constitution_1787": 3
+  },
+  "leave": {
+    "monroe_doctrine_1823": 1
+  },
+  "lee": {
+    "declaration_independence_1776": 2
+  },
+  "left": {
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "legislate": {
+    "declaration_independence_1776": 1
+  },
+  "legislation": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "legislative": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "legislature": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 9,
+    "declaration_independence_1776": 2
+  },
+  "legislatures": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 2
+  },
+  "legitimate": {
+    "monroe_doctrine_1823": 1
+  },
+  "less": {
+    "bill_of_rights_1789": 3
+  },
+  "let": {
+    "declaration_independence_1776": 1
+  },
+  "letters": {
+    "constitution_1787": 2
+  },
+  "levy": {
+    "declaration_independence_1776": 1
+  },
+  "levying": {
+    "constitution_1787": 1
+  },
+  "lewis": {
+    "declaration_independence_1776": 2
+  },
+  "liable": {
+    "constitution_1787": 1
+  },
+  "liberty": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "life": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "light": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "lightfoot": {
+    "declaration_independence_1776": 1
+  },
+  "like": {
+    "constitution_1787": 3
+  },
+  "likely": {
+    "declaration_independence_1776": 1
+  },
+  "likewise": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "limb": {
+    "bill_of_rights_1789": 1
+  },
+  "limitations": {
+    "constitution_1787": 1
+  },
+  "limited": {
+    "constitution_1787": 1
+  },
+  "lincoln": {
+    "emancipation_proclamation_1863": 2
+  },
+  "line": {
+    "constitution_1787": 1
+  },
+  "lines": {
+    "constitution_1787": 3
+  },
+  "list": {
+    "constitution_1787": 3
+  },
+  "lives": {
+    "declaration_independence_1776": 2
+  },
+  "livingston": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "long": {
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "longer": {
+    "constitution_1787": 1
+  },
+  "look": {
+    "monroe_doctrine_1823": 1
+  },
+  "lord": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 4
+  },
+  "loss": {
+    "monroe_doctrine_1823": 1
+  },
+  "louisiana": {
+    "emancipation_proclamation_1863": 1
+  },
+  "lyman": {
+    "declaration_independence_1776": 1
+  },
+  "lynch": {
+    "declaration_independence_1776": 1
+  },
+  "made": {
+    "constitution_1787": 9,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "madison": {
+    "constitution_1787": 1
+  },
+  "magazines": {
+    "constitution_1787": 1
+  },
+  "magnanimity": {
+    "declaration_independence_1776": 1
+  },
+  "maintain": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "majesty": {
+    "monroe_doctrine_1823": 1
+  },
+  "majority": {
+    "constitution_1787": 5,
+    "emancipation_proclamation_1863": 1
+  },
+  "make": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 10,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "making": {
+    "monroe_doctrine_1823": 1
+  },
+  "man": {
+    "emancipation_proclamation_1863": 1
+  },
+  "manifestation": {
+    "monroe_doctrine_1823": 1
+  },
+  "manifesting": {
+    "monroe_doctrine_1823": 1
+  },
+  "mankind": {
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 1
+  },
+  "manly": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "manner": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8,
+    "monroe_doctrine_1823": 1
+  },
+  "many": {
+    "declaration_independence_1776": 1
+  },
+  "march": {
+    "bill_of_rights_1789": 1
+  },
+  "maritime": {
+    "constitution_1787": 1
+  },
+  "marked": {
+    "declaration_independence_1776": 1
+  },
+  "marque": {
+    "constitution_1787": 2
+  },
+  "martin": {
+    "emancipation_proclamation_1863": 1
+  },
+  "mary": {
+    "emancipation_proclamation_1863": 1
+  },
+  "maryland": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "massachusetts": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2
+  },
+  "matters": {
+    "monroe_doctrine_1823": 1
+  },
+  "matthew": {
+    "declaration_independence_1776": 1
+  },
+  "matured": {
+    "monroe_doctrine_1823": 1
+  },
+  "may": {
+    "constitution_1787": 33,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "mchenry": {
+    "constitution_1787": 1
+  },
+  "mckean": {
+    "declaration_independence_1776": 1
+  },
+  "me": {
+    "emancipation_proclamation_1863": 1
+  },
+  "mean": {
+    "declaration_independence_1776": 1
+  },
+  "measure": {
+    "emancipation_proclamation_1863": 1
+  },
+  "measures": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "meet": {
+    "constitution_1787": 1
+  },
+  "meeting": {
+    "constitution_1787": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "member": {
+    "constitution_1787": 3
+  },
+  "members": {
+    "constitution_1787": 8,
+    "emancipation_proclamation_1863": 1
+  },
+  "men": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "menaced": {
+    "monroe_doctrine_1823": 1
+  },
+  "mentioned": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "mercenaries": {
+    "declaration_independence_1776": 1
+  },
+  "merciless": {
+    "declaration_independence_1776": 1
+  },
+  "middleton": {
+    "declaration_independence_1776": 1
+  },
+  "mifflin": {
+    "constitution_1787": 1
+  },
+  "migration": {
+    "constitution_1787": 1
+  },
+  "migrations": {
+    "declaration_independence_1776": 1
+  },
+  "miles": {
+    "constitution_1787": 1
+  },
+  "military": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 3
+  },
+  "militia": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 4
+  },
+  "minister": {
+    "monroe_doctrine_1823": 2
+  },
+  "ministers": {
+    "constitution_1787": 4
+  },
+  "misconstruction": {
+    "bill_of_rights_1789": 1
+  },
+  "misdemeanors": {
+    "constitution_1787": 1
+  },
+  "mississippi": {
+    "emancipation_proclamation_1863": 1
+  },
+  "mock": {
+    "declaration_independence_1776": 1
+  },
+  "mode": {
+    "constitution_1787": 1
+  },
+  "moderation": {
+    "monroe_doctrine_1823": 1
+  },
+  "monday": {
+    "constitution_1787": 1
+  },
+  "money": {
+    "constitution_1787": 6
+  },
+  "more": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "morris": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2
+  },
+  "morton": {
+    "declaration_independence_1776": 1
+  },
+  "most": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 5,
+    "monroe_doctrine_1823": 3
+  },
+  "movements": {
+    "monroe_doctrine_1823": 1
+  },
+  "much": {
+    "monroe_doctrine_1823": 2
+  },
+  "muhlenberg": {
+    "bill_of_rights_1789": 1
+  },
+  "multitude": {
+    "declaration_independence_1776": 1
+  },
+  "murders": {
+    "declaration_independence_1776": 1
+  },
+  "must": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "mutually": {
+    "declaration_independence_1776": 1
+  },
+  "my": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "name": {
+    "declaration_independence_1776": 1
+  },
+  "names": {
+    "constitution_1787": 2
+  },
+  "nathaniel": {
+    "constitution_1787": 1
+  },
+  "nation": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "nations": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "native": {
+    "declaration_independence_1776": 1
+  },
+  "natural": {
+    "constitution_1787": 1
+  },
+  "naturalization": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "nature": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 2
+  },
+  "naval": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "navy": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "nays": {
+    "constitution_1787": 2
+  },
+  "necessary": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "necessity": {
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "need": {
+    "monroe_doctrine_1823": 1
+  },
+  "needful": {
+    "constitution_1787": 2
+  },
+  "neglected": {
+    "declaration_independence_1776": 1
+  },
+  "negotiation": {
+    "monroe_doctrine_1823": 1
+  },
+  "neighbouring": {
+    "declaration_independence_1776": 1
+  },
+  "neither": {
+    "constitution_1787": 3
+  },
+  "nelson": {
+    "declaration_independence_1776": 1
+  },
+  "net": {
+    "constitution_1787": 1
+  },
+  "neutrality": {
+    "monroe_doctrine_1823": 1
+  },
+  "never": {
+    "monroe_doctrine_1823": 2
+  },
+  "nevertheless": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "new": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8,
+    "declaration_independence_1776": 8,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "next": {
+    "constitution_1787": 2
+  },
+  "nicholas": {
+    "constitution_1787": 1
+  },
+  "nine": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "ninth": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "no": {
+    "bill_of_rights_1789": 6,
+    "constitution_1787": 27,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "nobility": {
+    "constitution_1787": 2
+  },
+  "nominate": {
+    "constitution_1787": 1
+  },
+  "none": {
+    "monroe_doctrine_1823": 2
+  },
+  "nor": {
+    "bill_of_rights_1789": 10,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "norfolk": {
+    "emancipation_proclamation_1863": 2
+  },
+  "north": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "northampton": {
+    "emancipation_proclamation_1863": 1
+  },
+  "northwest": {
+    "monroe_doctrine_1823": 1
+  },
+  "not": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 7,
+    "constitution_1787": 22,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 5
+  },
+  "nothing": {
+    "constitution_1787": 1
+  },
+  "notwithstanding": {
+    "constitution_1787": 1
+  },
+  "now": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "number": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 11
+  },
+  "numbers": {
+    "constitution_1787": 1
+  },
+  "numerous": {
+    "constitution_1787": 1
+  },
+  "oath": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "object": {
+    "declaration_independence_1776": 2
+  },
+  "objections": {
+    "constitution_1787": 3
+  },
+  "obligation": {
+    "constitution_1787": 1
+  },
+  "obliged": {
+    "constitution_1787": 1
+  },
+  "observers": {
+    "monroe_doctrine_1823": 1
+  },
+  "obstructed": {
+    "declaration_independence_1776": 1
+  },
+  "obstructing": {
+    "declaration_independence_1776": 1
+  },
+  "obtained": {
+    "declaration_independence_1776": 1
+  },
+  "obtaining": {
+    "bill_of_rights_1789": 1
+  },
+  "obvious": {
+    "monroe_doctrine_1823": 2
+  },
+  "occasion": {
+    "monroe_doctrine_1823": 1
+  },
+  "occasions": {
+    "constitution_1787": 1
+  },
+  "occur": {
+    "monroe_doctrine_1823": 1
+  },
+  "off": {
+    "declaration_independence_1776": 2
+  },
+  "offence": {
+    "bill_of_rights_1789": 1
+  },
+  "offences": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "office": {
+    "constitution_1787": 19
+  },
+  "officer": {
+    "constitution_1787": 4
+  },
+  "officers": {
+    "constitution_1787": 8,
+    "declaration_independence_1776": 1
+  },
+  "offices": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2
+  },
+  "oliver": {
+    "declaration_independence_1776": 1
+  },
+  "once": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "one": {
+    "bill_of_rights_1789": 6,
+    "constitution_1787": 19,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 5
+  },
+  "only": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "open": {
+    "constitution_1787": 2
+  },
+  "operation": {
+    "declaration_independence_1776": 1
+  },
+  "opinion": {
+    "constitution_1787": 1
+  },
+  "opinions": {
+    "declaration_independence_1776": 1
+  },
+  "opposing": {
+    "declaration_independence_1776": 1
+  },
+  "oppressing": {
+    "monroe_doctrine_1823": 1
+  },
+  "oppressions": {
+    "declaration_independence_1776": 1
+  },
+  "ordain": {
+    "constitution_1787": 2
+  },
+  "order": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "organizing": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "origin": {
+    "monroe_doctrine_1823": 1
+  },
+  "original": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "originate": {
+    "constitution_1787": 1
+  },
+  "originated": {
+    "constitution_1787": 1
+  },
+  "orleans": {
+    "emancipation_proclamation_1863": 2
+  },
+  "other": {
+    "constitution_1787": 24,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 4
+  },
+  "others": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 3
+  },
+  "otherwise": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 2
+  },
+  "otis": {
+    "bill_of_rights_1789": 1
+  },
+  "ought": {
+    "declaration_independence_1776": 2
+  },
+  "our": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 26,
+    "emancipation_proclamation_1863": 4,
+    "monroe_doctrine_1823": 10
+  },
+  "ourselves": {
+    "constitution_1787": 1
+  },
+  "out": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "over": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2
+  },
+  "overt": {
+    "constitution_1787": 1
+  },
+  "owe": {
+    "monroe_doctrine_1823": 1
+  },
+  "own": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "owner": {
+    "bill_of_rights_1789": 1
+  },
+  "paca": {
+    "declaration_independence_1776": 1
+  },
+  "page": {
+    "constitution_1787": 4
+  },
+  "paid": {
+    "constitution_1787": 1
+  },
+  "paine": {
+    "declaration_independence_1776": 1
+  },
+  "papers": {
+    "bill_of_rights_1789": 1
+  },
+  "paralleled": {
+    "declaration_independence_1776": 1
+  },
+  "pardons": {
+    "constitution_1787": 1
+  },
+  "parishes": {
+    "emancipation_proclamation_1863": 1
+  },
+  "part": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 3
+  },
+  "participated": {
+    "emancipation_proclamation_1863": 1
+  },
+  "particular": {
+    "constitution_1787": 2
+  },
+  "particularly": {
+    "bill_of_rights_1789": 1
+  },
+  "parties": {
+    "monroe_doctrine_1823": 1
+  },
+  "partly": {
+    "constitution_1787": 1
+  },
+  "parts": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 4
+  },
+  "party": {
+    "constitution_1787": 4
+  },
+  "pass": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 3
+  },
+  "passed": {
+    "constitution_1787": 2
+  },
+  "paterson": {
+    "constitution_1787": 1
+  },
+  "patient": {
+    "declaration_independence_1776": 1
+  },
+  "pay": {
+    "constitution_1787": 2
+  },
+  "payment": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "peace": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 2
+  },
+  "peaceably": {
+    "bill_of_rights_1789": 1
+  },
+  "penalties": {
+    "constitution_1787": 1
+  },
+  "penn": {
+    "declaration_independence_1776": 1
+  },
+  "pennsylvania": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "people": {
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 10,
+    "emancipation_proclamation_1863": 6,
+    "monroe_doctrine_1823": 1
+  },
+  "perfect": {
+    "constitution_1787": 1
+  },
+  "perfidy": {
+    "declaration_independence_1776": 1
+  },
+  "period": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "person": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 16
+  },
+  "persons": {
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 6
+  },
+  "petersburg": {
+    "monroe_doctrine_1823": 1
+  },
+  "petition": {
+    "bill_of_rights_1789": 1
+  },
+  "petitioned": {
+    "declaration_independence_1776": 1
+  },
+  "petitions": {
+    "declaration_independence_1776": 1
+  },
+  "philip": {
+    "declaration_independence_1776": 1
+  },
+  "pierce": {
+    "constitution_1787": 1
+  },
+  "pinckney": {
+    "constitution_1787": 2
+  },
+  "piracies": {
+    "constitution_1787": 1
+  },
+  "place": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "places": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "plantations": {
+    "constitution_1787": 1
+  },
+  "plaquemines": {
+    "emancipation_proclamation_1863": 1
+  },
+  "pledge": {
+    "declaration_independence_1776": 1
+  },
+  "plundered": {
+    "declaration_independence_1776": 1
+  },
+  "policy": {
+    "monroe_doctrine_1823": 4
+  },
+  "political": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "population": {
+    "declaration_independence_1776": 1
+  },
+  "portion": {
+    "monroe_doctrine_1823": 2
+  },
+  "ports": {
+    "constitution_1787": 1
+  },
+  "portsmouth": {
+    "emancipation_proclamation_1863": 1
+  },
+  "portugal": {
+    "monroe_doctrine_1823": 2
+  },
+  "positions": {
+    "emancipation_proclamation_1863": 1
+  },
+  "post": {
+    "constitution_1787": 4
+  },
+  "posterity": {
+    "constitution_1787": 1
+  },
+  "power": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 12,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 4
+  },
+  "powers": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 5,
+    "monroe_doctrine_1823": 9
+  },
+  "precisely": {
+    "emancipation_proclamation_1863": 1
+  },
+  "preference": {
+    "constitution_1787": 1
+  },
+  "prejudice": {
+    "constitution_1787": 1
+  },
+  "preparation": {
+    "monroe_doctrine_1823": 1
+  },
+  "prescribe": {
+    "constitution_1787": 1
+  },
+  "prescribed": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "presence": {
+    "constitution_1787": 1
+  },
+  "present": {
+    "constitution_1787": 5,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "presented": {
+    "constitution_1787": 3
+  },
+  "presentment": {
+    "bill_of_rights_1789": 1
+  },
+  "preserve": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "preserved": {
+    "bill_of_rights_1789": 1
+  },
+  "preside": {
+    "constitution_1787": 1
+  },
+  "president": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 34,
+    "emancipation_proclamation_1863": 3
+  },
+  "presidt": {
+    "constitution_1787": 1
+  },
+  "press": {
+    "bill_of_rights_1789": 1
+  },
+  "pressing": {
+    "declaration_independence_1776": 1
+  },
+  "pretended": {
+    "declaration_independence_1776": 2
+  },
+  "prevent": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "previously": {
+    "bill_of_rights_1789": 1
+  },
+  "prince": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "princess": {
+    "emancipation_proclamation_1863": 1
+  },
+  "principal": {
+    "constitution_1787": 1
+  },
+  "principle": {
+    "monroe_doctrine_1823": 3
+  },
+  "principles": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "prior": {
+    "constitution_1787": 2
+  },
+  "private": {
+    "bill_of_rights_1789": 1
+  },
+  "privilege": {
+    "constitution_1787": 1
+  },
+  "privileged": {
+    "constitution_1787": 1
+  },
+  "privileges": {
+    "constitution_1787": 1
+  },
+  "pro": {
+    "constitution_1787": 1
+  },
+  "probable": {
+    "bill_of_rights_1789": 1
+  },
+  "proceed": {
+    "constitution_1787": 1
+  },
+  "proceeding": {
+    "monroe_doctrine_1823": 1
+  },
+  "proceedings": {
+    "constitution_1787": 4
+  },
+  "proceeds": {
+    "monroe_doctrine_1823": 1
+  },
+  "process": {
+    "bill_of_rights_1789": 2
+  },
+  "proclaimed": {
+    "emancipation_proclamation_1863": 1
+  },
+  "proclamation": {
+    "emancipation_proclamation_1863": 4
+  },
+  "produce": {
+    "constitution_1787": 1
+  },
+  "profit": {
+    "constitution_1787": 3
+  },
+  "progress": {
+    "constitution_1787": 1
+  },
+  "prohibited": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "prohibiting": {
+    "bill_of_rights_1789": 1
+  },
+  "promote": {
+    "constitution_1787": 2
+  },
+  "proof": {
+    "monroe_doctrine_1823": 1
+  },
+  "proper": {
+    "constitution_1787": 4,
+    "monroe_doctrine_1823": 2
+  },
+  "property": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "proportion": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "proposal": {
+    "monroe_doctrine_1823": 2
+  },
+  "propose": {
+    "constitution_1787": 2
+  },
+  "proposed": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "proposing": {
+    "constitution_1787": 1
+  },
+  "prosecutions": {
+    "bill_of_rights_1789": 1
+  },
+  "protect": {
+    "constitution_1787": 2
+  },
+  "protecting": {
+    "declaration_independence_1776": 1
+  },
+  "protection": {
+    "declaration_independence_1776": 2
+  },
+  "prove": {
+    "declaration_independence_1776": 1
+  },
+  "proved": {
+    "constitution_1787": 1
+  },
+  "provide": {
+    "constitution_1787": 8,
+    "declaration_independence_1776": 1
+  },
+  "provided": {
+    "constitution_1787": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "providence": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "province": {
+    "declaration_independence_1776": 1
+  },
+  "prudence": {
+    "declaration_independence_1776": 1
+  },
+  "public": {
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 8,
+    "declaration_independence_1776": 2
+  },
+  "publicly": {
+    "emancipation_proclamation_1863": 1
+  },
+  "publish": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "published": {
+    "constitution_1787": 1
+  },
+  "punish": {
+    "constitution_1787": 2
+  },
+  "punishment": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1
+  },
+  "punishments": {
+    "bill_of_rights_1789": 1
+  },
+  "purchased": {
+    "constitution_1787": 1
+  },
+  "purpose": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "purposes": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "pursuance": {
+    "constitution_1787": 1
+  },
+  "pursuant": {
+    "bill_of_rights_1789": 1
+  },
+  "pursue": {
+    "monroe_doctrine_1823": 1
+  },
+  "pursuing": {
+    "declaration_independence_1776": 1
+  },
+  "pursuit": {
+    "declaration_independence_1776": 1
+  },
+  "put": {
+    "bill_of_rights_1789": 1
+  },
+  "qualification": {
+    "constitution_1787": 1
+  },
+  "qualifications": {
+    "constitution_1787": 2
+  },
+  "qualified": {
+    "emancipation_proclamation_1863": 1
+  },
+  "quarter": {
+    "monroe_doctrine_1823": 2
+  },
+  "quartered": {
+    "bill_of_rights_1789": 1
+  },
+  "quartering": {
+    "declaration_independence_1776": 1
+  },
+  "question": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "questioned": {
+    "constitution_1787": 1
+  },
+  "quorum": {
+    "constitution_1787": 2
+  },
+  "raise": {
+    "constitution_1787": 1
+  },
+  "raising": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "ratification": {
+    "constitution_1787": 2
+  },
+  "ratified": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "ratifying": {
+    "constitution_1787": 1
+  },
+  "ravaged": {
+    "declaration_independence_1776": 1
+  },
+  "re": {
+    "bill_of_rights_1789": 1
+  },
+  "read": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "reasonable": {
+    "emancipation_proclamation_1863": 1
+  },
+  "rebellion": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 6
+  },
+  "receipts": {
+    "constitution_1787": 1
+  },
+  "receive": {
+    "constitution_1787": 5
+  },
+  "received": {
+    "emancipation_proclamation_1863": 1
+  },
+  "recess": {
+    "constitution_1787": 2
+  },
+  "recognition": {
+    "monroe_doctrine_1823": 1
+  },
+  "recognize": {
+    "emancipation_proclamation_1863": 2
+  },
+  "recommend": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "reconsider": {
+    "constitution_1787": 1
+  },
+  "reconsideration": {
+    "constitution_1787": 1
+  },
+  "reconsidered": {
+    "constitution_1787": 1
+  },
+  "records": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "rectitude": {
+    "declaration_independence_1776": 1
+  },
+  "redress": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "reduce": {
+    "declaration_independence_1776": 1
+  },
+  "refused": {
+    "declaration_independence_1776": 3
+  },
+  "refusing": {
+    "declaration_independence_1776": 2
+  },
+  "regard": {
+    "monroe_doctrine_1823": 2
+  },
+  "regular": {
+    "constitution_1787": 1
+  },
+  "regulate": {
+    "constitution_1787": 2
+  },
+  "regulated": {
+    "bill_of_rights_1789": 3
+  },
+  "regulation": {
+    "constitution_1787": 3
+  },
+  "regulations": {
+    "constitution_1787": 3
+  },
+  "relating": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "relations": {
+    "monroe_doctrine_1823": 3
+  },
+  "reliance": {
+    "declaration_independence_1776": 1
+  },
+  "religion": {
+    "bill_of_rights_1789": 1
+  },
+  "religious": {
+    "constitution_1787": 1
+  },
+  "relinquish": {
+    "declaration_independence_1776": 1
+  },
+  "remain": {
+    "constitution_1787": 1
+  },
+  "remaining": {
+    "declaration_independence_1776": 1
+  },
+  "remains": {
+    "monroe_doctrine_1823": 1
+  },
+  "remarked": {
+    "monroe_doctrine_1823": 1
+  },
+  "reminded": {
+    "declaration_independence_1776": 1
+  },
+  "remote": {
+    "monroe_doctrine_1823": 1
+  },
+  "removal": {
+    "constitution_1787": 3
+  },
+  "removed": {
+    "constitution_1787": 3
+  },
+  "render": {
+    "declaration_independence_1776": 2
+  },
+  "repassed": {
+    "constitution_1787": 1
+  },
+  "repeated": {
+    "declaration_independence_1776": 3
+  },
+  "repeatedly": {
+    "declaration_independence_1776": 1
+  },
+  "repel": {
+    "constitution_1787": 1
+  },
+  "representation": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "representative": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1
+  },
+  "representatives": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 8,
+    "constitution_1787": 15,
+    "declaration_independence_1776": 1
+  },
+  "represented": {
+    "emancipation_proclamation_1863": 1
+  },
+  "repress": {
+    "emancipation_proclamation_1863": 1
+  },
+  "reprieves": {
+    "constitution_1787": 1
+  },
+  "reprisal": {
+    "constitution_1787": 2
+  },
+  "republican": {
+    "constitution_1787": 1
+  },
+  "require": {
+    "constitution_1787": 3
+  },
+  "required": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "requires": {
+    "declaration_independence_1776": 1
+  },
+  "requisite": {
+    "constitution_1787": 1
+  },
+  "resent": {
+    "monroe_doctrine_1823": 1
+  },
+  "reserved": {
+    "bill_of_rights_1789": 1
+  },
+  "reserving": {
+    "constitution_1787": 1
+  },
+  "resident": {
+    "constitution_1787": 1
+  },
+  "residing": {
+    "monroe_doctrine_1823": 1
+  },
+  "resignation": {
+    "constitution_1787": 3
+  },
+  "resolution": {
+    "constitution_1787": 1
+  },
+  "resolved": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1
+  },
+  "resources": {
+    "monroe_doctrine_1823": 1
+  },
+  "respect": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "respecting": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "respective": {
+    "constitution_1787": 5,
+    "monroe_doctrine_1823": 2
+  },
+  "respectively": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "rest": {
+    "declaration_independence_1776": 1
+  },
+  "restrictive": {
+    "bill_of_rights_1789": 1
+  },
+  "results": {
+    "monroe_doctrine_1823": 1
+  },
+  "retained": {
+    "bill_of_rights_1789": 1
+  },
+  "return": {
+    "constitution_1787": 2
+  },
+  "returned": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "returning": {
+    "constitution_1787": 1
+  },
+  "returns": {
+    "constitution_1787": 1
+  },
+  "revenue": {
+    "constitution_1787": 2
+  },
+  "revision": {
+    "constitution_1787": 1
+  },
+  "rhode": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "richard": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "richd": {
+    "constitution_1787": 1
+  },
+  "right": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 7
+  },
+  "rights": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 3
+  },
+  "rise": {
+    "monroe_doctrine_1823": 1
+  },
+  "roads": {
+    "constitution_1787": 1
+  },
+  "robert": {
+    "declaration_independence_1776": 2
+  },
+  "robt": {
+    "constitution_1787": 1
+  },
+  "rodney": {
+    "declaration_independence_1776": 1
+  },
+  "roger": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "ross": {
+    "declaration_independence_1776": 1
+  },
+  "rufus": {
+    "constitution_1787": 1
+  },
+  "rule": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "ruler": {
+    "declaration_independence_1776": 1
+  },
+  "rules": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 5
+  },
+  "rush": {
+    "declaration_independence_1776": 1
+  },
+  "russian": {
+    "monroe_doctrine_1823": 1
+  },
+  "rutledge": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "s": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "sacred": {
+    "declaration_independence_1776": 1
+  },
+  "safety": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "said": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3,
+    "emancipation_proclamation_1863": 4
+  },
+  "salaries": {
+    "declaration_independence_1776": 1
+  },
+  "sam": {
+    "bill_of_rights_1789": 1
+  },
+  "same": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 12,
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 3
+  },
+  "saml": {
+    "constitution_1787": 1
+  },
+  "samuel": {
+    "declaration_independence_1776": 3
+  },
+  "satisfactory": {
+    "monroe_doctrine_1823": 1
+  },
+  "savages": {
+    "declaration_independence_1776": 1
+  },
+  "scarcely": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "science": {
+    "constitution_1787": 1
+  },
+  "seal": {
+    "emancipation_proclamation_1863": 1
+  },
+  "sealed": {
+    "constitution_1787": 1
+  },
+  "searched": {
+    "bill_of_rights_1789": 1
+  },
+  "searches": {
+    "bill_of_rights_1789": 1
+  },
+  "seas": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 3
+  },
+  "seat": {
+    "constitution_1787": 2
+  },
+  "seats": {
+    "constitution_1787": 1
+  },
+  "second": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 1
+  },
+  "secrecy": {
+    "constitution_1787": 1
+  },
+  "secretary": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "section": {
+    "constitution_1787": 22
+  },
+  "secure": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "securing": {
+    "constitution_1787": 1
+  },
+  "securities": {
+    "constitution_1787": 1
+  },
+  "security": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "seem": {
+    "declaration_independence_1776": 1
+  },
+  "seized": {
+    "bill_of_rights_1789": 1
+  },
+  "seizures": {
+    "bill_of_rights_1789": 1
+  },
+  "self": {
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "senate": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 17
+  },
+  "senator": {
+    "constitution_1787": 4
+  },
+  "senators": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8
+  },
+  "sent": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "sentiments": {
+    "monroe_doctrine_1823": 1
+  },
+  "separate": {
+    "declaration_independence_1776": 1
+  },
+  "separation": {
+    "declaration_independence_1776": 2
+  },
+  "september": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "seriously": {
+    "monroe_doctrine_1823": 1
+  },
+  "service": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6,
+    "emancipation_proclamation_1863": 2
+  },
+  "services": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "session": {
+    "constitution_1787": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "set": {
+    "emancipation_proclamation_1863": 1
+  },
+  "settlement": {
+    "declaration_independence_1776": 1
+  },
+  "seven": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "seventeenth": {
+    "constitution_1787": 1
+  },
+  "seventh": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "several": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 9
+  },
+  "seward": {
+    "emancipation_proclamation_1863": 1
+  },
+  "sex": {
+    "amendment_19_1920": 1
+  },
+  "sexes": {
+    "declaration_independence_1776": 1
+  },
+  "shall": {
+    "amendment_19_1920": 3,
+    "bill_of_rights_1789": 26,
+    "constitution_1787": 191,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 7,
+    "monroe_doctrine_1823": 4
+  },
+  "she": {
+    "monroe_doctrine_1823": 1
+  },
+  "sherman": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "shew": {
+    "monroe_doctrine_1823": 1
+  },
+  "shewn": {
+    "declaration_independence_1776": 1
+  },
+  "ships": {
+    "constitution_1787": 1
+  },
+  "should": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 4,
+    "monroe_doctrine_1823": 4
+  },
+  "side": {
+    "monroe_doctrine_1823": 1
+  },
+  "sign": {
+    "constitution_1787": 2
+  },
+  "signed": {
+    "constitution_1787": 1
+  },
+  "silver": {
+    "constitution_1787": 1
+  },
+  "similar": {
+    "monroe_doctrine_1823": 1
+  },
+  "sincerely": {
+    "emancipation_proclamation_1863": 1
+  },
+  "sitting": {
+    "constitution_1787": 2
+  },
+  "six": {
+    "constitution_1787": 3
+  },
+  "sixth": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "sixty": {
+    "emancipation_proclamation_1863": 4
+  },
+  "slaves": {
+    "emancipation_proclamation_1863": 2
+  },
+  "smaller": {
+    "constitution_1787": 1
+  },
+  "smith": {
+    "declaration_independence_1776": 1
+  },
+  "so": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 6
+  },
+  "soldier": {
+    "bill_of_rights_1789": 1
+  },
+  "sole": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "solemnly": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "solicitude": {
+    "monroe_doctrine_1823": 1
+  },
+  "sorts": {
+    "emancipation_proclamation_1863": 1
+  },
+  "south": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "southern": {
+    "monroe_doctrine_1823": 1
+  },
+  "spaight": {
+    "constitution_1787": 1
+  },
+  "spain": {
+    "monroe_doctrine_1823": 5
+  },
+  "speaker": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "spectators": {
+    "monroe_doctrine_1823": 1
+  },
+  "speech": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "speedy": {
+    "bill_of_rights_1789": 1
+  },
+  "square": {
+    "constitution_1787": 1
+  },
+  "st": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 6,
+    "monroe_doctrine_1823": 1
+  },
+  "stage": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "standard": {
+    "constitution_1787": 1
+  },
+  "standing": {
+    "declaration_independence_1776": 1
+  },
+  "state": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 49,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 6
+  },
+  "stated": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "statement": {
+    "constitution_1787": 1
+  },
+  "states": {
+    "amendment_19_1920": 4,
+    "bill_of_rights_1789": 12,
+    "constitution_1787": 80,
+    "declaration_independence_1776": 8,
+    "emancipation_proclamation_1863": 20,
+    "monroe_doctrine_1823": 9
+  },
+  "station": {
+    "declaration_independence_1776": 1
+  },
+  "stations": {
+    "emancipation_proclamation_1863": 1
+  },
+  "stephen": {
+    "declaration_independence_1776": 1
+  },
+  "still": {
+    "monroe_doctrine_1823": 2
+  },
+  "stockton": {
+    "declaration_independence_1776": 1
+  },
+  "stone": {
+    "declaration_independence_1776": 1
+  },
+  "strength": {
+    "monroe_doctrine_1823": 1
+  },
+  "strong": {
+    "emancipation_proclamation_1863": 1
+  },
+  "stronger": {
+    "monroe_doctrine_1823": 1
+  },
+  "subdue": {
+    "monroe_doctrine_1823": 1
+  },
+  "subject": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1
+  },
+  "subjects": {
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "submitted": {
+    "declaration_independence_1776": 1
+  },
+  "submitting": {
+    "monroe_doctrine_1823": 1
+  },
+  "subscribed": {
+    "constitution_1787": 1
+  },
+  "subsequent": {
+    "constitution_1787": 1
+  },
+  "substance": {
+    "declaration_independence_1776": 1
+  },
+  "such": {
+    "constitution_1787": 33,
+    "declaration_independence_1776": 6,
+    "emancipation_proclamation_1863": 5,
+    "monroe_doctrine_1823": 2
+  },
+  "suffer": {
+    "declaration_independence_1776": 1
+  },
+  "sufferable": {
+    "declaration_independence_1776": 1
+  },
+  "sufferance": {
+    "declaration_independence_1776": 1
+  },
+  "sufficient": {
+    "constitution_1787": 1
+  },
+  "suffrage": {
+    "constitution_1787": 1
+  },
+  "suitable": {
+    "emancipation_proclamation_1863": 1
+  },
+  "suits": {
+    "bill_of_rights_1789": 1
+  },
+  "sundays": {
+    "constitution_1787": 1
+  },
+  "superior": {
+    "declaration_independence_1776": 1
+  },
+  "superscript": {
+    "bill_of_rights_1789": 1
+  },
+  "support": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "supported": {
+    "bill_of_rights_1789": 1
+  },
+  "suppress": {
+    "constitution_1787": 1
+  },
+  "suppressing": {
+    "emancipation_proclamation_1863": 1
+  },
+  "supreme": {
+    "constitution_1787": 7,
+    "declaration_independence_1776": 1
+  },
+  "surely": {
+    "monroe_doctrine_1823": 1
+  },
+  "suspended": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2
+  },
+  "suspending": {
+    "declaration_independence_1776": 1
+  },
+  "swarms": {
+    "declaration_independence_1776": 1
+  },
+  "swear": {
+    "constitution_1787": 1
+  },
+  "system": {
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 3
+  },
+  "systems": {
+    "declaration_independence_1776": 1
+  },
+  "t": {
+    "bill_of_rights_1789": 1
+  },
+  "take": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3
+  },
+  "taken": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "taking": {
+    "declaration_independence_1776": 1
+  },
+  "tax": {
+    "constitution_1787": 3
+  },
+  "taxed": {
+    "constitution_1787": 1
+  },
+  "taxes": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "taylor": {
+    "declaration_independence_1776": 1
+  },
+  "temporary": {
+    "constitution_1787": 1
+  },
+  "tempore": {
+    "constitution_1787": 1
+  },
+  "ten": {
+    "constitution_1787": 5
+  },
+  "tender": {
+    "constitution_1787": 1
+  },
+  "tenth": {
+    "bill_of_rights_1789": 1
+  },
+  "tenure": {
+    "declaration_independence_1776": 1
+  },
+  "term": {
+    "constitution_1787": 5
+  },
+  "terminate": {
+    "monroe_doctrine_1823": 1
+  },
+  "terms": {
+    "declaration_independence_1776": 1
+  },
+  "terrebonne": {
+    "emancipation_proclamation_1863": 1
+  },
+  "territory": {
+    "constitution_1787": 1
+  },
+  "test": {
+    "constitution_1787": 1
+  },
+  "testimony": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "texas": {
+    "emancipation_proclamation_1863": 1
+  },
+  "than": {
+    "bill_of_rights_1789": 5,
+    "constitution_1787": 5,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 3
+  },
+  "their": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 20,
+    "declaration_independence_1776": 20,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 13
+  },
+  "theirs": {
+    "monroe_doctrine_1823": 1
+  },
+  "them": {
+    "constitution_1787": 11,
+    "declaration_independence_1776": 15,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 3
+  },
+  "themselves": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 4
+  },
+  "then": {
+    "constitution_1787": 5,
+    "emancipation_proclamation_1863": 4,
+    "monroe_doctrine_1823": 2
+  },
+  "thenceforward": {
+    "emancipation_proclamation_1863": 1
+  },
+  "there": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 2
+  },
+  "thereby": {
+    "constitution_1787": 1
+  },
+  "therefore": {
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 2
+  },
+  "therein": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "thereof": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 12,
+    "emancipation_proclamation_1863": 6
+  },
+  "thereto": {
+    "emancipation_proclamation_1863": 1
+  },
+  "these": {
+    "declaration_independence_1776": 13
+  },
+  "they": {
+    "constitution_1787": 12,
+    "declaration_independence_1776": 7,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 3
+  },
+  "thing": {
+    "constitution_1787": 2
+  },
+  "things": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "think": {
+    "constitution_1787": 3
+  },
+  "third": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 4
+  },
+  "thirds": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 9
+  },
+  "thirteen": {
+    "declaration_independence_1776": 1
+  },
+  "thirty": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 6
+  },
+  "thomas": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 6
+  },
+  "thornton": {
+    "declaration_independence_1776": 1
+  },
+  "thos": {
+    "constitution_1787": 2
+  },
+  "those": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 7
+  },
+  "thought": {
+    "monroe_doctrine_1823": 1
+  },
+  "thousand": {
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 4,
+    "emancipation_proclamation_1863": 4
+  },
+  "three": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8,
+    "emancipation_proclamation_1863": 3
+  },
+  "through": {
+    "monroe_doctrine_1823": 1
+  },
+  "throughout": {
+    "constitution_1787": 3
+  },
+  "throw": {
+    "declaration_independence_1776": 1
+  },
+  "thus": {
+    "declaration_independence_1776": 1
+  },
+  "ties": {
+    "declaration_independence_1776": 1
+  },
+  "till": {
+    "declaration_independence_1776": 1
+  },
+  "time": {
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 16,
+    "declaration_independence_1776": 5,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "times": {
+    "constitution_1787": 4,
+    "declaration_independence_1776": 1
+  },
+  "title": {
+    "constitution_1787": 3
+  },
+  "together": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "tonnage": {
+    "constitution_1787": 1
+  },
+  "too": {
+    "declaration_independence_1776": 1
+  },
+  "totally": {
+    "declaration_independence_1776": 2
+  },
+  "toward": {
+    "monroe_doctrine_1823": 1
+  },
+  "towns": {
+    "declaration_independence_1776": 1
+  },
+  "trade": {
+    "declaration_independence_1776": 1
+  },
+  "train": {
+    "declaration_independence_1776": 1
+  },
+  "training": {
+    "constitution_1787": 1
+  },
+  "tranquility": {
+    "constitution_1787": 1
+  },
+  "transient": {
+    "declaration_independence_1776": 1
+  },
+  "transmit": {
+    "constitution_1787": 1
+  },
+  "transmitted": {
+    "monroe_doctrine_1823": 1
+  },
+  "transporting": {
+    "declaration_independence_1776": 2
+  },
+  "treason": {
+    "constitution_1787": 7
+  },
+  "treasure": {
+    "monroe_doctrine_1823": 1
+  },
+  "treasury": {
+    "constitution_1787": 3
+  },
+  "treat": {
+    "declaration_independence_1776": 1
+  },
+  "treaties": {
+    "constitution_1787": 3
+  },
+  "treaty": {
+    "constitution_1787": 1
+  },
+  "trial": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 2
+  },
+  "tribes": {
+    "constitution_1787": 1
+  },
+  "tribunals": {
+    "constitution_1787": 1
+  },
+  "tried": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1
+  },
+  "troops": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "true": {
+    "monroe_doctrine_1823": 1
+  },
+  "trust": {
+    "constitution_1787": 4
+  },
+  "truths": {
+    "declaration_independence_1776": 1
+  },
+  "try": {
+    "constitution_1787": 1
+  },
+  "twelfth": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "twenty": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "twice": {
+    "bill_of_rights_1789": 1
+  },
+  "two": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 17,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "tyranny": {
+    "declaration_independence_1776": 2
+  },
+  "tyrant": {
+    "declaration_independence_1776": 1
+  },
+  "tyrants": {
+    "declaration_independence_1776": 1
+  },
+  "unacknowledged": {
+    "declaration_independence_1776": 1
+  },
+  "unalienable": {
+    "declaration_independence_1776": 1
+  },
+  "unanimous": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "uncomfortable": {
+    "declaration_independence_1776": 1
+  },
+  "under": {
+    "constitution_1787": 15,
+    "declaration_independence_1776": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "understanding": {
+    "monroe_doctrine_1823": 1
+  },
+  "undistinguished": {
+    "declaration_independence_1776": 1
+  },
+  "unexampled": {
+    "monroe_doctrine_1823": 1
+  },
+  "unfit": {
+    "declaration_independence_1776": 1
+  },
+  "unfriendly": {
+    "monroe_doctrine_1823": 1
+  },
+  "uniform": {
+    "constitution_1787": 3
+  },
+  "union": {
+    "constitution_1787": 6
+  },
+  "united": {
+    "amendment_19_1920": 3,
+    "bill_of_rights_1789": 7,
+    "constitution_1787": 54,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 14,
+    "monroe_doctrine_1823": 9
+  },
+  "unless": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 7,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 1
+  },
+  "unreasonable": {
+    "bill_of_rights_1789": 1
+  },
+  "unsettled": {
+    "monroe_doctrine_1823": 1
+  },
+  "until": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 3
+  },
+  "unusual": {
+    "bill_of_rights_1789": 1,
+    "declaration_independence_1776": 1
+  },
+  "unwarrantable": {
+    "declaration_independence_1776": 1
+  },
+  "unworthy": {
+    "declaration_independence_1776": 1
+  },
+  "up": {
+    "constitution_1787": 3
+  },
+  "upon": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 3
+  },
+  "us": {
+    "declaration_independence_1776": 11,
+    "monroe_doctrine_1823": 1
+  },
+  "use": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "useful": {
+    "constitution_1787": 1
+  },
+  "usurpations": {
+    "declaration_independence_1776": 3
+  },
+  "utterly": {
+    "declaration_independence_1776": 1
+  },
+  "v": {
+    "constitution_1787": 1
+  },
+  "vacancies": {
+    "constitution_1787": 5
+  },
+  "vacated": {
+    "constitution_1787": 1
+  },
+  "valid": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2
+  },
+  "valuable": {
+    "declaration_independence_1776": 1
+  },
+  "value": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "varying": {
+    "bill_of_rights_1789": 1
+  },
+  "very": {
+    "monroe_doctrine_1823": 1
+  },
+  "vessels": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "vest": {
+    "constitution_1787": 1
+  },
+  "vested": {
+    "constitution_1787": 4,
+    "emancipation_proclamation_1863": 1
+  },
+  "vi": {
+    "constitution_1787": 1
+  },
+  "vice": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 8
+  },
+  "view": {
+    "monroe_doctrine_1823": 1
+  },
+  "vii": {
+    "constitution_1787": 1
+  },
+  "violated": {
+    "bill_of_rights_1789": 1
+  },
+  "violence": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "virginia": {
+    "constitution_1787": 3,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "virtue": {
+    "emancipation_proclamation_1863": 2
+  },
+  "viz": {
+    "bill_of_rights_1789": 1
+  },
+  "voice": {
+    "declaration_independence_1776": 1
+  },
+  "vote": {
+    "amendment_19_1920": 1,
+    "constitution_1787": 5
+  },
+  "voted": {
+    "constitution_1787": 1
+  },
+  "voters": {
+    "emancipation_proclamation_1863": 1
+  },
+  "votes": {
+    "constitution_1787": 9
+  },
+  "voting": {
+    "constitution_1787": 1
+  },
+  "wages": {
+    "emancipation_proclamation_1863": 1
+  },
+  "waging": {
+    "declaration_independence_1776": 1
+  },
+  "walton": {
+    "declaration_independence_1776": 1
+  },
+  "wanting": {
+    "declaration_independence_1776": 1
+  },
+  "war": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 4,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "warfare": {
+    "declaration_independence_1776": 1
+  },
+  "warned": {
+    "declaration_independence_1776": 1
+  },
+  "warranted": {
+    "emancipation_proclamation_1863": 1
+  },
+  "warrants": {
+    "bill_of_rights_1789": 1
+  },
+  "wars": {
+    "monroe_doctrine_1823": 2
+  },
+  "was": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 4
+  },
+  "washington": {
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "water": {
+    "constitution_1787": 1
+  },
+  "we": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 11,
+    "monroe_doctrine_1823": 16
+  },
+  "wednesday": {
+    "bill_of_rights_1789": 1
+  },
+  "weights": {
+    "constitution_1787": 1
+  },
+  "welfare": {
+    "constitution_1787": 2
+  },
+  "well": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "were": {
+    "emancipation_proclamation_1863": 1
+  },
+  "west": {
+    "emancipation_proclamation_1863": 1
+  },
+  "what": {
+    "constitution_1787": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "whatever": {
+    "constitution_1787": 1
+  },
+  "whatsoever": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "when": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 11,
+    "declaration_independence_1776": 3,
+    "emancipation_proclamation_1863": 1,
+    "monroe_doctrine_1823": 1
+  },
+  "whenever": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "where": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1
+  },
+  "whereas": {
+    "emancipation_proclamation_1863": 1
+  },
+  "whereby": {
+    "declaration_independence_1776": 1
+  },
+  "wherein": {
+    "bill_of_rights_1789": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "whereof": {
+    "constitution_1787": 2,
+    "emancipation_proclamation_1863": 2
+  },
+  "which": {
+    "amendment_19_1920": 1,
+    "bill_of_rights_1789": 4,
+    "constitution_1787": 34,
+    "declaration_independence_1776": 10,
+    "emancipation_proclamation_1863": 2,
+    "monroe_doctrine_1823": 17
+  },
+  "while": {
+    "declaration_independence_1776": 1
+  },
+  "whipple": {
+    "declaration_independence_1776": 1
+  },
+  "who": {
+    "constitution_1787": 9,
+    "monroe_doctrine_1823": 1
+  },
+  "whole": {
+    "constitution_1787": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "wholesome": {
+    "declaration_independence_1776": 1
+  },
+  "whom": {
+    "constitution_1787": 2
+  },
+  "whose": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 2
+  },
+  "wil": {
+    "constitution_1787": 1
+  },
+  "will": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 3,
+    "declaration_independence_1776": 2,
+    "emancipation_proclamation_1863": 5,
+    "monroe_doctrine_1823": 1
+  },
+  "william": {
+    "constitution_1787": 2,
+    "declaration_independence_1776": 6,
+    "emancipation_proclamation_1863": 1
+  },
+  "williams": {
+    "declaration_independence_1776": 1
+  },
+  "williamson": {
+    "constitution_1787": 1
+  },
+  "wilson": {
+    "constitution_1787": 1,
+    "declaration_independence_1776": 1
+  },
+  "wisdom": {
+    "monroe_doctrine_1823": 1
+  },
+  "wit": {
+    "emancipation_proclamation_1863": 2
+  },
+  "witherspoon": {
+    "declaration_independence_1776": 1
+  },
+  "within": {
+    "constitution_1787": 8,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 2
+  },
+  "without": {
+    "bill_of_rights_1789": 3,
+    "constitution_1787": 7,
+    "declaration_independence_1776": 3,
+    "monroe_doctrine_1823": 1
+  },
+  "witness": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 1,
+    "emancipation_proclamation_1863": 1
+  },
+  "witnesses": {
+    "bill_of_rights_1789": 2,
+    "constitution_1787": 1
+  },
+  "wm": {
+    "constitution_1787": 3
+  },
+  "wolcott": {
+    "declaration_independence_1776": 1
+  },
+  "word": {
+    "constitution_1787": 3
+  },
+  "words": {
+    "constitution_1787": 1
+  },
+  "work": {
+    "constitution_1787": 1
+  },
+  "works": {
+    "declaration_independence_1776": 1
+  },
+  "world": {
+    "declaration_independence_1776": 3
+  },
+  "would": {
+    "declaration_independence_1776": 2,
+    "monroe_doctrine_1823": 1
+  },
+  "writ": {
+    "constitution_1787": 1
+  },
+  "writing": {
+    "constitution_1787": 1
+  },
+  "writings": {
+    "constitution_1787": 1
+  },
+  "writs": {
+    "constitution_1787": 1
+  },
+  "written": {
+    "constitution_1787": 1
+  },
+  "wythe": {
+    "declaration_independence_1776": 1
+  },
+  "yards": {
+    "constitution_1787": 1
+  },
+  "year": {
+    "constitution_1787": 9,
+    "emancipation_proclamation_1863": 4
+  },
+  "years": {
+    "constitution_1787": 12
+  },
+  "yeas": {
+    "constitution_1787": 2
+  },
+  "york": {
+    "bill_of_rights_1789": 1,
+    "constitution_1787": 2,
+    "declaration_independence_1776": 1,
+    "emancipation_proclamation_1863": 1
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "ano": 1920,
+    "arquivo_fonte": "corpus_fonte/amendment_19_1920.txt",
+    "bytes": 622,
+    "classe_acesso": "publico",
+    "doc_id": "amendment_19_1920",
+    "fonte_url": "https://www.archives.gov/exhibits/featured-documents/19th-amendment",
+    "hash_sha256": "5d0d704603aa86a0a75db0261b7616ff8e7b396b61f98a90f368eb9a11e1c923",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 4,
+    "titulo": "19th Amendment 1920",
+    "versao_pipeline": "1.0.0-f1"
+  },
+  {
+    "ano": 1789,
+    "arquivo_fonte": "corpus_fonte/bill_of_rights_1789.txt",
+    "bytes": 5181,
+    "classe_acesso": "publico",
+    "doc_id": "bill_of_rights_1789",
+    "fonte_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+    "hash_sha256": "d3df52fcc37a0fdd24ba9b63d1c14622f807a0b4631921cb583f419e023f6c78",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 21,
+    "titulo": "Bill of Rights 1789",
+    "versao_pipeline": "1.0.0-f1"
+  },
+  {
+    "ano": 1787,
+    "arquivo_fonte": "corpus_fonte/constitution_1787.txt",
+    "bytes": 27045,
+    "classe_acesso": "publico",
+    "doc_id": "constitution_1787",
+    "fonte_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "hash_sha256": "ae7173998351ea4da220500acbaca35a2723782dcd71227e4b4d4298f8e50a5e",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 168,
+    "titulo": "Constitution 1787",
+    "versao_pipeline": "1.0.0-f1"
+  },
+  {
+    "ano": 1776,
+    "arquivo_fonte": "corpus_fonte/declaration_independence_1776.txt",
+    "bytes": 9151,
+    "classe_acesso": "publico",
+    "doc_id": "declaration_independence_1776",
+    "fonte_url": "https://www.archives.gov/founding-docs/declaration-transcript",
+    "hash_sha256": "4996612f5d7183af918fff48573f6a38ace953ebeefb773b6cdaf2f59ffa38ca",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 104,
+    "titulo": "Declaration of Independence 1776",
+    "versao_pipeline": "1.0.0-f1"
+  },
+  {
+    "ano": 1863,
+    "arquivo_fonte": "corpus_fonte/emancipation_proclamation_1863.txt",
+    "bytes": 4319,
+    "classe_acesso": "publico",
+    "doc_id": "emancipation_proclamation_1863",
+    "fonte_url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation",
+    "hash_sha256": "5615c796bad8928cd6b5ba2bff183dab874874d02362e4ba93baf4bf680855dd",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 14,
+    "titulo": "Emancipation Proclamation 1863",
+    "versao_pipeline": "1.0.0-f1"
+  },
+  {
+    "ano": 1823,
+    "arquivo_fonte": "corpus_fonte/monroe_doctrine_1823.txt",
+    "bytes": 5749,
+    "classe_acesso": "restrito",
+    "doc_id": "monroe_doctrine_1823",
+    "fonte_url": "https://www.archives.gov/exhibits/american-originals/monroe-doctrine",
+    "hash_sha256": "c9b4275af9a0c298a0200cd0e62473022d77aebfe8b5ab55085906b67a169d6d",
+    "licenca": "Domínio público federal EUA — 17 U.S.C. §105 + docs séc. XVIII/XIX",
+    "linhas": 4,
+    "titulo": "Monroe Doctrine 1823",
+    "versao_pipeline": "1.0.0-f1"
+  }
+]

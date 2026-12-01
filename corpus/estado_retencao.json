@@ -1,0 +1,44 @@
+[
+  {
+    "ano_referencia": 2026,
+    "doc_id": "amendment_19_1920",
+    "motivo": "sem expiração definida; vigente",
+    "reter_ate_ano": null,
+    "status": "vigente"
+  },
+  {
+    "ano_referencia": 2026,
+    "doc_id": "bill_of_rights_1789",
+    "motivo": "sem expiração definida; vigente",
+    "reter_ate_ano": null,
+    "status": "vigente"
+  },
+  {
+    "ano_referencia": 2026,
+    "doc_id": "constitution_1787",
+    "motivo": "vigente pela política: reter_ate_ano 2100 >= 2026",
+    "reter_ate_ano": 2100,
+    "status": "vigente"
+  },
+  {
+    "ano_referencia": 2026,
+    "doc_id": "declaration_independence_1776",
+    "motivo": "documento expirado pela política: reter_ate_ano 1900 < 2026",
+    "reter_ate_ano": 1900,
+    "status": "expirado"
+  },
+  {
+    "ano_referencia": 2026,
+    "doc_id": "emancipation_proclamation_1863",
+    "motivo": "sem expiração definida; vigente",
+    "reter_ate_ano": null,
+    "status": "vigente"
+  },
+  {
+    "ano_referencia": 2026,
+    "doc_id": "monroe_doctrine_1823",
+    "motivo": "sem expiração definida; vigente",
+    "reter_ate_ano": null,
+    "status": "vigente"
+  }
+]

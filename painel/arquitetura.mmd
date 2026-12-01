@@ -1,0 +1,9 @@
+flowchart LR
+  A[Corpus fonte archives] --> B[Ingestao com hash]
+  B --> C[Metadados e hashes]
+  C --> D[Indice invertido]
+  D --> E[Busca com autorizacao]
+  C --> F[Retencao com expiracao]
+  F --> E
+  E --> G[Painel resumo e metricas]
+  F --> G
