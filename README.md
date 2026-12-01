@@ -102,7 +102,7 @@ Gabarito `painel/gabarito_prk.json`: 6 queries (slaves/continent/truths âncoras
 
 Thresholds pré-fixados (contrato): arquivista P@1=1.00, R@5=1.00; público P@1=1.00 (sobre avaliadas), R@5>=0.50 — todos atendidos. Gerar: `python3 scripts/avaliar_prk.py`; testar: `python3 -m unittest discover -s tests -v`.
 
-Limites honestos: busca lexical exata ([a-z]+, sem stemming); recall total do arquivista por construção (índice exato recupera tudo); público paga o preço da autorização — continent (restrito) e truths (expirado) retornam vazio com sem_resultados=true, P@k null, R@k 0.0; precisão média do público exclui nulls (denominador n_avaliadas explícito).
+Limites honestos: busca lexical exata ([a-z]+, sem stemming); recall total do arquivista por construção (índice exato recupera tudo); público paga o preço da autorização — continent (restrito) e truths (expirado) retornam vazio com sem_resultados=true, P@k null, R@k 0.0; precisão média do público exclui nulls (denominador n_avaliadas explícito). Caso exploratório fora do contrato (medido pelo orquestrador, 2026-12-01): query `states` com 6 relevantes excede k_max=5 — arquivista R@5=5/6≈0.8333, público R@5=4/6≈0.6667; recall top-k é limitado por k por construção, não é defeito da busca.
 
 ## 9. Painel
 
