@@ -1,30 +1,55 @@
 # lab-document-lifecycle
 
-![status](https://img.shields.io/badge/status-F1%20funda%C3%A7%C3%A3o-blue)
+![status](https://img.shields.io/badge/status-F1%2BF2%2BF3%20aceito-blue)
 ![corpus](https://img.shields.io/badge/corpus-6%20docs%20reais-green)
-![tests](https://img.shields.io/badge/tests-9%20ok-brightgreen)
+![tests](https://img.shields.io/badge/tests-15%20ok-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+
+> Ciclo de vida documental mínimo e auditável sobre 6 transcritos reais do
+> National Archives (EUA): ingestão com hash, metadados com linhagem, índice
+> invertido com 1729 termos, busca com autorização por papel, retenção com
+> expiração simulada, medição precision/recall@k, apresentação executiva e
+> dashboard — tudo em Python stdlib, sem rede, com números sempre gerados por código.
 
 ## 1. Charter + disclaimer
 
-- Charter: piloto público DE-19 Gestão de documentos, Fase A proposto — pipeline
-  mínimo de ciclo de vida documental sobre 6 documentos reais do National Archives.
-- Vínculo DE-19: este repo é a fundação F1 do DE-19, padrão herdado do DE-18
-  (aceito F1+F2), sem ID numérica no nome.
+- Charter: piloto público DE-19 Gestão de documentos e conteúdo não estruturado,
+  Fase A — pipeline de ciclo de vida documental sobre documentos reais.
+- Vínculo DE-19: este repo é a entrega F1 (fundação) + F2 (apresentação) + F3
+  (medição P/R@k) do DE-19, no padrão herdado do DE-18, sem ID numérica no nome.
+- Status: **ACEITO pelo operador em 2026-12-01** (DoD integralmente coberto,
+  auditoria própria sem pendências abertas).
 - Disclaimer: acervo histórico em domínio público; a política de retenção é
-  simulada para o exercício; sem PII; sem rede externa na execução.
+  simulada para o exercício (anos 1900/2100); sem PII; sem rede externa na execução.
 
 ## 2. O que é
 
-Pipeline documental: ingestão com sha256, metadados com linhagem, índice
-invertido, busca com autorização por papel, retenção com expiração simulada
-e painel de resumo. Tudo em Python stdlib, dados reais, números medidos.
+Cada documento do acervo percorre 5 etapas, todas registradas e reproduzíveis:
+
+1. **Ingestão** — o txt do `corpus_fonte/` é lido e tem seu sha256 medido; nada
+   entra no pipeline sem hash.
+2. **Metadados + linhagem** — cada doc ganha `doc_id`, título, ano, fonte URL,
+   licença, bytes, linhas, classe de acesso (`publico`/`restrito`), hash e versão
+   do pipeline. Dá para responder "de onde veio este documento?" em 1 clique.
+3. **Índice invertido** — 1729 termos (`[a-z]+`, stopwords mínimas listadas) com
+   postagens termo → {doc: frequência}.
+4. **Busca autorizada** — `buscar(termo, role)`: `publico` enxerga 5 docs,
+   `arquivista` enxerga 6. Negada retorna **vazio + motivo, sem vazar conteúdo**.
+   Exemplo: `continent` só existe no doc restrito → público recebe negação,
+   arquivista recebe `monroe_doctrine_1823 x2`.
+5. **Retenção** — política por `reter_ate_ano`: `declaration` (1900) sai da busca
+   pública mas segue listada no relatório com o motivo; `constitution` (2100)
+   segue vigente. O painel fecha o ciclo com resumo, métricas, slides e dashboard.
 
 ## 3. Para quem
 
-- Curadores e arquivistas que precisam de ciclo de vida mínimo auditável.
-- Estudantes do acervo fundador dos EUA.
-- Operador/orquestrador que valida F1 antes de fases seguintes.
+- **Curadores e arquivistas** — precisam de ciclo de vida mínimo auditável: todo
+  número do painel aponta até fonte + hash + versão do pipeline.
+- **Estudantes do acervo fundador dos EUA** — 6 documentos históricos reais com
+  linhagem completa, prontos para consulta por papel.
+- **Operador/orquestrador** — valida cada fase por bateria verde + regen
+  byte-idêntica antes de aceitar; o padrão (8 slides + dashboard + checklist) é
+  reutilizável em DE-06/DE-17/DE-18/DE-19 (ver `docs/padrao-apresentacao-dados.md`).
 
 ## 4. Arquitetura
 
@@ -38,6 +63,7 @@ flowchart LR
   F --> E
   E --> G[Painel resumo e metricas]
   F --> G
+  G --> H[Apresentacao 8 slides e dashboard]
 ```
 
 Ver `painel/arquitetura.mmd`. Especificação: `docs/spec/doc-lifecycle.md`.
@@ -45,38 +71,59 @@ Ver `painel/arquitetura.mmd`. Especificação: `docs/spec/doc-lifecycle.md`.
 ## 5. Fontes
 
 6 transcritos archives.gov, acesso 2026-12-01, domínio público federal
-(17 U.S.C. §105 + docs séc. XVIII/XIX). Detalhes + sha256 em `SOURCES.md`:
+(17 U.S.C. §105 + docs séc. XVIII/XIX). Hashes e linhas medidos por execução
+real; detalhes em `SOURCES.md`:
 
-- Bill of Rights — `bill-of-rights-transcript`
-- Declaration — `declaration-transcript`
-- Emancipation — `emancipation-proclamation`
-- 19th Amendment — `19th-amendment`
-- Constitution — `constitution-transcript`
-- Monroe Doctrine — `monroe-doctrine`
+| doc_id | ano | linhas | bytes | sha256[:8] | classe |
+|---|---|---|---|---|---|
+| `bill_of_rights_1789` | 1789 | 21 | 5181 | `d3df52fc` | publico |
+| `declaration_independence_1776` | 1776 | 104 | 9151 | `4996612f` | publico (expirado simulado) |
+| `emancipation_proclamation_1863` | 1863 | 14 | 4319 | `5615c796` | publico |
+| `amendment_19_1920` | 1920 | 4 | 622 | `5d0d7046` | publico |
+| `constitution_1787` | 1787 | 168 | 27045 | `ae717399` | publico (vigente até 2100) |
+| `monroe_doctrine_1823` | 1823 | 4 parágrafos | 5749 | `c9b4275a` | **restrito** |
+
+Nota: `monroe_doctrine_1823.txt` tem 4 parágrafos longos (4 "linhas" no `wc -l`) —
+contagem parcial honesta, conteúdo integral preservado.
 
 ## 6. Fluxo
 
-1. `scripts/ingest.py` lê `corpus_fonte/` e gera `corpus/metadados.json` + `corpus/hashes.json`.
-2. `scripts/indice.py` gera `corpus/indice.json` (termo → doc:freq, stopwords removidas).
-3. `scripts/retencao.py` gera `corpus/estado_retencao.json` (1 expirado, 5 vigentes).
-4. `scripts/busca.py` serve `buscar(termo, role)` — `publico` vê 5, `arquivista` vê 6.
-5. `painel/gerar_painel.py` gera `painel/resumo.md` + `painel/metricas.json`.
+1. `scripts/ingest.py` — lê `corpus_fonte/*.txt` → gera `corpus/metadados.json`
+   (6 docs, 13 campos cada) + `corpus/hashes.json` (doc → sha256).
+2. `scripts/indice.py` — lê o corpus → gera `corpus/indice.json`
+   (1729 termos; termo → {doc_id: frequência}).
+3. `scripts/retencao.py` — aplica a política (`reter_ate_ano`, referência 2026) →
+   gera `corpus/estado_retencao.json` (5 vigentes, 1 expirado).
+4. `scripts/busca.py` — serve `buscar(termo, role)`: filtra por classe de acesso
+   + estado de retenção, ranqueia por frequência; negação = vazio + motivo.
+5. `scripts/avaliar_prk.py` (F3) — cruza gabarito × busca por role × k={1,3,5} →
+   gera `painel/gabarito_prk.json` + `painel/prk.json` (36 células + 6 médias).
+6. `painel/gerar_painel.py` — gera `painel/resumo.md` + `painel/metricas.json`.
+7. `apresentacao/gerar_apresentacao.py` + `painel/gerar_dashboard.py` (F2) —
+   geram `apresentacao/index.html` (8 slides) + `painel/dashboard.html`
+   (sempre sobrescritos pelos geradores; HTML nunca editado à mão).
 
 ## 7. Bateria
 
-`tests/test_doc.py` — 9 testes stdlib `unittest`:
+15 testes stdlib `unittest` (`tests/test_doc.py` 9 + `tests/test_prk.py` 6):
 
-- ingestão conta 6 docs; hashes íntegros por releitura;
-- índice contém `slaves → emancipation` e não contém termo ausente;
-- busca autorizada retorna o doc; busca `publico` no restrito retorna vazio + motivo;
-- retenção expira o simulado e preserva o vigente; linhagem fonte+hash;
-- determinismo (2 ingestões = mesmo sha).
+- **F1 (9):** ingestão conta 6 docs; hashes íntegros por releitura; índice contém
+  `slaves → emancipation x2` e não contém termo ausente; busca autorizada retorna
+  o doc; busca `publico` no restrito (`continent`) e no expirado (`truths`) retorna
+  vazio + motivo sem vazar conteúdo; retenção expira o simulado (1900) e preserva
+  o vigente (2100); linhagem fonte+hash+versão de cada doc; determinismo
+  (2 ingestões = mesmo sha).
+- **F3 (6):** gabarito tem 6 queries com relevantes derivados do índice real;
+  1 célula conferida por recomputação independente; thresholds pré-fixados
+  (arquivista P@1=R@5=1.00; público P@1=1.00 sobre avaliadas, R@5≥0.50);
+  determinismo (2 avaliações = mesmo `prk.json`); médias com denominadores
+  explícitos (`n_avaliadas`/`n_total`; público avalia 4/6 — 2 negações).
 
-Roda com: `python3 -m unittest discover -s tests -v`.
+Roda com: `python3 -m unittest discover -s tests -v` → `Ran 15 tests OK`.
 
 ## 8. Resultados
 
-Medidos por execução real em 2026-12-01:
+Medidos por execução real em 2026-12-01 (regen byte-idêntica no PC):
 
 - `bill_of_rights_1789`: sha `d3df52fc…`, 21 linhas, 5181 bytes.
 - `declaration_independence_1776`: sha `4996612f…`, 104 linhas, 9151 bytes — expirado.
@@ -85,7 +132,7 @@ Medidos por execução real em 2026-12-01:
 - `constitution_1787`: sha `ae717399…`, 168 linhas, 27045 bytes — vigente até 2100.
 - `monroe_doctrine_1823`: sha `c9b4275a…`, 4 parágrafos, 5749 bytes — restrito.
 - Índice: 1729 termos. Exemplo: `slaves → emancipation_proclamation_1863 x2`.
-- Bateria: 9/9 OK (F1) + 6/6 P/R@k (F3) = 15/15 OK.
+- Bateria: 9/9 (F1) + 6/6 P/R@k (F3) = **15/15 OK**.
 
 ### Precisão/Recall@k — F3 medido (lido de `painel/prk.json`)
 
@@ -100,6 +147,11 @@ Gabarito `painel/gabarito_prk.json`: 6 queries (slaves/continent/truths âncoras
 | publico | 3 | 0.7500 | 0.5333 | 4/6 |
 | publico | 5 | 0.4500 | 0.5333 | 4/6 |
 
+**Como ler:** cada linha fixa role + k e mostra a média sobre as queries. O
+arquivista recupera tudo (índice exato) — R@5=1.00. O público paga o preço da
+autorização — 2 queries negadas (R=0), por isso R@5=0.5333 ≥ 0.50. P@1=1.00 nos
+dois papéis: o topo do ranking nunca erra.
+
 Thresholds pré-fixados (contrato): arquivista P@1=1.00, R@5=1.00; público P@1=1.00 (sobre avaliadas), R@5>=0.50 — todos atendidos. Gerar: `python3 scripts/avaliar_prk.py`; testar: `python3 -m unittest discover -s tests -v`.
 
 Limites honestos: busca lexical exata ([a-z]+, sem stemming); recall total do arquivista por construção (índice exato recupera tudo); público paga o preço da autorização — continent (restrito) e truths (expirado) retornam vazio com sem_resultados=true, P@k null, R@k 0.0; precisão média do público exclui nulls (denominador n_avaliadas explícito). Caso exploratório fora do contrato (medido pelo orquestrador, 2026-12-01): query `states` com 6 relevantes excede k_max=5 — arquivista R@5=5/6≈0.8333, público R@5=4/6≈0.6667; recall top-k é limitado por k por construção, não é defeito da busca.
@@ -109,40 +161,59 @@ Limites honestos: busca lexical exata ([a-z]+, sem stemming); recall total do ar
 - `painel/resumo.md`: documentos, estado de retenção, buscas de exemplo.
 - `painel/metricas.json`: `n_docs=6`, `n_termos=1729`, `n_expirados=1`,
   `n_vigentes=5`, buscas de exemplo e estado completo.
-- Gerar: `python3 painel/gerar_painel.py`.
+- `painel/dashboard.html`: dashboard executivo completo — KPIs, 3 SVG gerados por
+  código (bytes por doc, donut 5 vigentes × 1 expirado, frequência das buscas),
+  tabelas de linhagem/proveniência, buscas exemplo, retenção e rodapé de auditoria
+  (hashes completos + commit âncora + comando de reprodução).
+- Gerar: `python3 painel/gerar_painel.py` e `python3 painel/gerar_dashboard.py`
+  (o gerador é a fonte da verdade).
 
 ## 10. Estrutura
 
 ```text
 corpus_fonte/      6 txt reais
 docs/spec/         doc-lifecycle.md
-scripts/           ingest.py indice.py busca.py retencao.py
+docs/              padrao-apresentacao-dados.md
+scripts/           ingest.py indice.py busca.py retencao.py avaliar_prk.py
 corpus/            metadados.json hashes.json indice.json estado_retencao.json
-tests/             test_doc.py
-painel/            gerar_painel.py arquitetura.mmd resumo.md metricas.json
-SOURCES.md README.md resultado.json progresso.log
+tests/             test_doc.py test_prk.py
+painel/            gerar_painel.py gerar_dashboard.py arquitetura.mmd
+                   resumo.md metricas.json dashboard.html
+                   gabarito_prk.json prk.json
+apresentacao/      gerar_apresentacao.py index.html
+SOURCES.md README.md
 ```
+
+(`resultado.json`/`progresso.log` vivem nos outputs do Prime, fora do git.)
 
 ## 11. Reprodução — 1 comando
 
 ```bash
-python3 scripts/ingest.py && python3 scripts/indice.py && python3 scripts/retencao.py && python3 painel/gerar_painel.py && python3 -m unittest discover -s tests -v
+python3 scripts/ingest.py && python3 scripts/indice.py && python3 scripts/retencao.py && python3 scripts/avaliar_prk.py && python3 painel/gerar_painel.py && python3 apresentacao/gerar_apresentacao.py && python3 painel/gerar_dashboard.py && python3 -m unittest discover -s tests -v
 ```
 
-Requer só Python 3.11+ stdlib. Todo `open` usa `encoding="utf-8", newline=""`;
-subprocess usa `sys.executable`.
+Requer só Python 3.11+ stdlib. Saída esperada: `Ran 15 tests OK`, HTML
+byte-idêntico (geradores determinísticos). Todo `open` usa
+`encoding="utf-8", newline=""`; subprocess usa `sys.executable`.
 
 ## 12. Limites
 
 - Corpus fixo de 6 docs; tokenização só `[a-z]+`, sem stemming.
 - 1 doc restrito (`monroe_doctrine_1823`) e 1 doc expirado simulado (`declaration…`).
 - Retenção simulada (anos 1900/2100, referência 2026) — único dado não-real.
-- Sem OCR, sem rede, sem persistência além de JSON.
+- Recall top-k limitado por k (caso `states`: 6 relevantes > k_max=5).
+- Sem OCR, sem rede, sem persistência além de JSON; custo de LLM não auditável
+  nesta entrega (`tokens_consumidos=0`).
 
 ## 13. Histórico
 
-- 2026-12-01: F1 fundação — ingestão, índice, busca autorizada, retenção,
-  painel, bateria 9/9, hashes reais (este commit).
+- 2026-12-01 F1 (`8442ce3`): fundação — ingestão, índice, busca autorizada,
+  retenção, painel, bateria 9/9, hashes reais.
+- 2026-12-01 F2 (`f806658`): apresentação — 8 slides offline + dashboard
+  reformulado + padrão reutilizável DE-06/17/18/19.
+- 2026-12-01 F3 (`8616320`): medição — P/R@k com thresholds pré-fixados,
+  bateria 15/15.
+- 2026-12-01 (`aebd4ef`): nota honesta do caso `states` + **ACEITE formal** do DE-19.
 
 ## 14. MIT
 
@@ -150,20 +221,21 @@ MIT License, holder Alex (ver `LICENSE`).
 
 ## 15. Apêndice — contrato de entrega
 
-- `resultado.json`: contrato §9 do briefing (status, arquivos_tocados lista,
+- `resultado.json`: contrato §9 de cada briefing (status, arquivos_tocados lista,
   validacao + logs colados).
 - `progresso.log`: append por etapa.
-- Lessons em `/state/lessons_learned_20261201_de19_f1_doc.md`;
-  `done_20261201_de19_f1_doc.json` em `/state/`.
+- Lessons em `/state/lessons_learned_<task_id>.md`;
+  `done_<task_id>.json` em `/state/` (sempre, inclusive em falha).
 
 ## 16. Apresentação
 
 - Executiva offline: `apresentacao/index.html` — 8 slides standalone (arquivo único,
   CSS/JS inline, sem CDN): capa, problema (`continent` restrito / `truths` expirado),
   dados reais (6 archives.gov + hashes), método, dashboard (3 SVG por código),
-  resultados, limites+reprodução, fechamento MIT.
+  resultados, limites+reprodução, fechamento MIT. Navegação por setas/teclado/
+  clique, tema claro/escuro, responsivo, imprime em PDF.
 - Dashboard regenerável: `painel/dashboard.html` — KPIs (6 docs, 1729 termos,
-  5 vigentes/1 expirado, 9/9 bateria), mesmos 3 SVG, linhagem/proveniência,
+  5 vigentes/1 expirado, bateria 15/15), mesmos 3 SVG, linhagem/proveniência,
   buscas exemplo, retenção, rodapé auditoria.
 - Padrão: `docs/padrao-apresentacao-dados.md`.
 - Gerar (fonte da verdade, HTML nunca editado à mão):

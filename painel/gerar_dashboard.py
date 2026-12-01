@@ -41,12 +41,14 @@ def ler_ancora():
 
 
 def contar_testes():
-    p = BASE / "tests" / "test_doc.py"
-    try:
-        txt = ler_texto(p)
-        return len(re.findall(r"def (test_\w+)", txt))
-    except FileNotFoundError:
-        return 9
+    total = 0
+    for p in sorted((BASE / "tests").glob("test_*.py")):
+        try:
+            txt = ler_texto(p)
+            total += len(re.findall(r"def (test_\w+)", txt))
+        except FileNotFoundError:
+            pass
+    return total or 9
 
 
 def svg_barras_bytes(metadados):
@@ -206,7 +208,7 @@ def main():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DE-19 Dashboard — Ciclo de vida documental F1/F2</title>
+<title>DE-19 Dashboard — Ciclo de vida documental F1/F2/F3</title>
 <style>
 :root{--bg:#fff;--fg:#111827;--mut:#6b7280;--card:#f8fafc;--bd:#e5e7eb;--acc:#1d4ed8}
 *{box-sizing:border-box}
