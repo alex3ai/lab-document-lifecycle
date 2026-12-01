@@ -138,3 +138,20 @@ MIT License, holder Alex (ver `LICENSE`).
 - `progresso.log`: append por etapa.
 - Lessons em `/state/lessons_learned_20261201_de19_f1_doc.md`;
   `done_20261201_de19_f1_doc.json` em `/state/`.
+
+## 16. Apresentação
+
+- Executiva offline: `apresentacao/index.html` — 8 slides standalone (arquivo único,
+  CSS/JS inline, sem CDN): capa, problema (`continent` restrito / `truths` expirado),
+  dados reais (6 archives.gov + hashes), método, dashboard (3 SVG por código),
+  resultados, limites+reprodução, fechamento MIT.
+- Dashboard regenerável: `painel/dashboard.html` — KPIs (6 docs, 1729 termos,
+  5 vigentes/1 expirado, 9/9 bateria), mesmos 3 SVG, linhagem/proveniência,
+  buscas exemplo, retenção, rodapé auditoria.
+- Padrão: `docs/padrao-apresentacao-dados.md`.
+- Gerar (fonte da verdade, HTML nunca editado à mão):
+
+```bash
+python3 apresentacao/gerar_apresentacao.py
+python3 painel/gerar_dashboard.py
+```

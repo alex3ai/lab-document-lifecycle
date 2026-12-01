@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DE-19 Gestão documental — Apresentação executiva F2</title>
+<style>
+:root{--bg:#ffffff;--fg:#111827;--mut:#6b7280;--card:#f8fafc;--acc:#1d4ed8;--ok:#16a34a;--bad:#dc2626;--bd:#e5e7eb}
+body.dark{--bg:#0b1220;--fg:#e5e7eb;--mut:#9ca3af;--card:#111c33;--acc:#93c5fd;--bd:#263449}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header.top{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;justify-content:space-between;padding:.6rem 1rem;background:var(--card);border-bottom:1px solid var(--bd)}
+header.top nav{display:flex;gap:.35rem;flex-wrap:wrap}
+header.top a.dot{width:.9rem;height:.9rem;border-radius:50%;background:var(--bd);display:inline-block;border:1px solid var(--mut)}
+header.top a.dot.on{background:var(--acc)}
+main{max-width:1000px;margin:0 auto;padding:1rem}
+section.slide{display:none;border:1px solid var(--bd);border-radius:14px;padding:1.4rem;margin:1rem 0;background:var(--bg)}
+section.slide.on{display:block}
+.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}
+.badge{border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:.25rem .7rem;font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.82rem;margin:.6rem 0}
+th,td{border:1px solid var(--bd);padding:.35rem .5rem;text-align:left;vertical-align:top;word-break:break-word}
+th{background:var(--card)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82em}
+pre{background:#0b1220;color:#e5e7eb;padding:.8rem;border-radius:10px;overflow:auto;font-size:.8rem}
+body.dark pre{background:#000}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.card{border:1px solid var(--bd);border-radius:12px;padding:.8rem;background:var(--card)}
+.kpis{display:flex;gap:.6rem;flex-wrap:wrap}
+.kpi{border:1px solid var(--bd);border-radius:10px;padding:.5rem .8rem;background:var(--card)}
+.controls{display:flex;gap:.6rem;align-items:center;margin:.6rem 0;flex-wrap:wrap}
+button{border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .9rem;cursor:pointer}
+a{color:var(--acc)}
+@media print{header.top,.controls,.dots{display:none!important}section.slide{display:block!important;break-inside:avoid;border:1px solid #999}}
+@media (max-width:640px){body{font-size:15px}table{font-size:.75rem}pre{font-size:.72rem}}
+</style>
+</head>
+<body>
+<header class="top">
+<div><strong>DE-19 · Gestão documental — F2 apresentação</strong> <span style="color:var(--mut)">8 slides · offline · commit 8442ce3</span></div>
+<nav class="dots" aria-label="navegação de slides">
+<a class="dot" href="#s1" aria-label="slide 1"></a><a class="dot" href="#s2" aria-label="slide 2"></a><a class="dot" href="#s3" aria-label="slide 3"></a><a class="dot" href="#s4" aria-label="slide 4"></a><a class="dot" href="#s5" aria-label="slide 5"></a><a class="dot" href="#s6" aria-label="slide 6"></a><a class="dot" href="#s7" aria-label="slide 7"></a><a class="dot" href="#s8" aria-label="slide 8"></a>
+<button id="tema" type="button">claro/escuro</button>
+</nav>
+</header>
+<main>
+<div class="controls"><button id="ant" type="button">← anterior</button><button id="prox" type="button">próximo →</button><span id="pos" style="color:var(--mut)"></span></div>
+
+<section class="slide" id="s1">
+<h1>Ciclo de vida documental — 6 documentos reais, busca autorizada, retenção auditável</h1>
+<div class="badges">
+<span class="badge">6 docs reais archives.gov</span>
+<span class="badge">1729 termos no índice</span>
+<span class="badge">busca autorizada publico/arquivista</span>
+<span class="badge">bateria 9/9 verde</span>
+</div>
+<p><strong>Frase de valor:</strong> 6 documentos reais do National Archives, 1729 termos indexados, busca com autorização por papel e bateria verde 9/9 — ciclo de vida auditável em stdlib.</p>
+<div class="kpis">
+<span class="kpi">docs: 6</span>
+<span class="kpi">termos: 1729</span>
+<span class="kpi">vigentes: 5 · expirados: 1</span>
+<span class="kpi">pipeline 1.0.0-f1 · ref 2026</span>
+</div>
+<p style="color:var(--mut)">Use ← → ou clique nas bolinhas · link direto #sN · tema claro/escuro · impressão gera PDF com os 8 slides.</p>
+</section>
+
+<section class="slide" id="s2">
+<h2>Problema — autorização e retenção decidem o que o público vê</h2>
+<p>Caso concreto 1 — <code>continent</code> só existe no documento <strong>restrito</strong> <code>monroe_doctrine_1823</code> (2 ocorrências): <code>publico</code> recebe lista vazia + motivo de acesso negado, <code>arquivista</code> recebe <code>monroe_doctrine_1823 x2</code>. Sem vazar trecho.</p>
+<p>Caso concreto 2 — <code>truths</code> só existe no documento <strong>expirado simulado</strong> <code>declaration_independence_1776</code> (1 ocorrência): <code>publico</code> recebe vazio + negado, <code>arquivista</code> recebe <code>declaration_independence_1776 x1</code>.</p>
+<p>Controle positivo — <code>slaves</code> em <code>emancipation_proclamation_1863 x2</code> visível ao público. Controle negativo — <code>qwertyxyzabc</code> ausente do índice.</p>
+</section>
+
+<section class="slide" id="s3">
+<h2>Dados reais — 6 fontes archives.gov, acesso 2026-12-01, domínio público</h2>
+<p>Domínio público federal EUA (17 U.S.C. §105 + docs séc. XVIII/XIX). Sem PII. Hashes, bytes e linhas medidos por execução real.</p>
+<table><thead><tr><th>doc_id</th><th>fonte archives.gov</th><th>sha256</th><th>bytes</th><th>linhas</th></tr></thead>
+<tbody>
+<tr><td><code>amendment_19_1920</code></td><td><a href="https://www.archives.gov/exhibits/featured-documents/19th-amendment">https://www.archives.gov/exhibits/featured-documents/19th-amendment</a></td><td><code>5d0d704603aa86a0a75db0261b7616ff8e7b396b61f98a90f368eb9a11e1c923</code></td><td>622</td><td>4</td></tr>
+<tr><td><code>bill_of_rights_1789</code></td><td><a href="https://www.archives.gov/founding-docs/bill-of-rights-transcript">https://www.archives.gov/founding-docs/bill-of-rights-transcript</a></td><td><code>d3df52fcc37a0fdd24ba9b63d1c14622f807a0b4631921cb583f419e023f6c78</code></td><td>5181</td><td>21</td></tr>
+<tr><td><code>constitution_1787</code></td><td><a href="https://www.archives.gov/founding-docs/constitution-transcript">https://www.archives.gov/founding-docs/constitution-transcript</a></td><td><code>ae7173998351ea4da220500acbaca35a2723782dcd71227e4b4d4298f8e50a5e</code></td><td>27045</td><td>168</td></tr>
+<tr><td><code>declaration_independence_1776</code></td><td><a href="https://www.archives.gov/founding-docs/declaration-transcript">https://www.archives.gov/founding-docs/declaration-transcript</a></td><td><code>4996612f5d7183af918fff48573f6a38ace953ebeefb773b6cdaf2f59ffa38ca</code></td><td>9151</td><td>104</td></tr>
+<tr><td><code>emancipation_proclamation_1863</code></td><td><a href="https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation">https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation</a></td><td><code>5615c796bad8928cd6b5ba2bff183dab874874d02362e4ba93baf4bf680855dd</code></td><td>4319</td><td>14</td></tr>
+<tr><td><code>monroe_doctrine_1823</code></td><td><a href="https://www.archives.gov/exhibits/american-originals/monroe-doctrine">https://www.archives.gov/exhibits/american-originals/monroe-doctrine</a></td><td><code>c9b4275af9a0c298a0200cd0e62473022d77aebfe8b5ab55085906b67a169d6d</code></td><td>5749</td><td>4</td></tr>
+</tbody></table>
+<p style="color:var(--mut)">URLs extraídas de SOURCES.md por regex: 6 archives.gov. Verificação: sha256sum + wc -l reproduzem os valores.</p>
+</section>
+
+<section class="slide" id="s4">
+<h2>Método — ingestão → metadados → índice → busca/retenção → painel</h2>
+<ol>
+<li><strong>Ingestão</strong> lê <code>corpus_fonte/*.txt</code> e mede sha256/bytes/linhas.</li>
+<li><strong>Metadados</strong> fixam fonte URL + hash + versão <code>1.0.0-f1</code> por doc.</li>
+<li><strong>Índice</strong> invertido lower + <code>[a-z]+</code>, stopwords removidas → 1729 termos.</li>
+<li><strong>Busca</strong> <code>buscar(termo, role)</code>: publico vê 5, arquivista vê 6, expirado sai do público.</li>
+<li><strong>Retenção</strong> simulada ref 2026: 1900 expirado, 2100 vigente.</li>
+<li><strong>Painel</strong> resume + métricas determinísticas.</li>
+</ol>
+<p>Convenção F1: restrito = <code>monroe_doctrine_1823</code> · expirado simulado = <code>declaration_independence_1776</code> (1900) · vigente = <code>constitution_1787</code> (2100).</p>
+<pre>flowchart LR
+  A[Corpus fonte archives] --&gt; B[Ingestao com hash]
+  B --&gt; C[Metadados e hashes]
+  C --&gt; D[Indice invertido]
+  D --&gt; E[Busca com autorizacao]
+  C --&gt; F[Retencao com expiracao]
+  F --&gt; E
+  E --&gt; G[Painel resumo e metricas]
+  F --&gt; G
+</pre>
+</section>
+
+<section class="slide" id="s5">
+<h2>Dashboard — bytes, retenção e buscas (gerados por código)</h2>
+<div class="grid3">
+<div class="card"><h3>Bytes por documento</h3><svg viewBox="0 0 640 288" role="img" aria-label="Barras de bytes por documento, maximo 27045 bytes" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto"><title>Bytes por documento (max 27045)</title><text x="10" y="49" font-size="11" fill="currentColor">amendment_19_1920</text><rect x="230" y="30" width="8.7" height="28" rx="4" fill="#2563eb"><title>amendment_19_1920: 622 bytes</title></rect><text x="244.7" y="49" font-size="11" fill="currentColor">622</text>
+<text x="10" y="87" font-size="11" fill="currentColor">bill_of_rights_1789</text><rect x="230" y="68" width="72.8" height="28" rx="4" fill="#2563eb"><title>bill_of_rights_1789: 5181 bytes</title></rect><text x="308.8" y="87" font-size="11" fill="currentColor">5181</text>
+<text x="10" y="125" font-size="11" fill="currentColor">constitution_1787</text><rect x="230" y="106" width="380.0" height="28" rx="4" fill="#2563eb"><title>constitution_1787: 27045 bytes</title></rect><text x="616.0" y="125" font-size="11" fill="currentColor">27045</text>
+<text x="10" y="163" font-size="11" fill="currentColor">declaration_independence_1776</text><rect x="230" y="144" width="128.6" height="28" rx="4" fill="#2563eb"><title>declaration_independence_1776: 9151 bytes</title></rect><text x="364.6" y="163" font-size="11" fill="currentColor">9151</text>
+<text x="10" y="201" font-size="11" fill="currentColor">emancipation_proclamation_1863</text><rect x="230" y="182" width="60.7" height="28" rx="4" fill="#2563eb"><title>emancipation_proclamation_1863: 4319 bytes</title></rect><text x="296.7" y="201" font-size="11" fill="currentColor">4319</text>
+<text x="10" y="239" font-size="11" fill="currentColor">monroe_doctrine_1823</text><rect x="230" y="220" width="80.8" height="28" rx="4" fill="#2563eb"><title>monroe_doctrine_1823: 5749 bytes</title></rect><text x="316.8" y="239" font-size="11" fill="currentColor">5749</text></svg></div>
+<div class="card"><h3>Retenção: 5 vigentes x 1 expirado</h3><svg viewBox="0 0 320 180" role="img" aria-label="Retencao: 5 vigentes e 1 expirados" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto"><title>Vigentes 5 x Expirados 1</title><circle cx="90" cy="90" r="60" fill="none" stroke="#e5e7eb" stroke-width="28"/><circle cx="90" cy="90" r="60" fill="none" stroke="#16a34a" stroke-width="28" stroke-dasharray="314.2 377.0" transform="rotate(-90 90 180)" stroke-linecap="butt"><title>Vigentes: 5</title></circle><circle cx="90" cy="90" r="60" fill="none" stroke="#dc2626" stroke-width="28" stroke-dasharray="62.8 377.0" stroke-dashoffset="-314.2" transform="rotate(-90 90 180)" stroke-linecap="butt"><title>Expirados: 1</title></circle><text x="90" y="95" text-anchor="middle" font-size="16" fill="currentColor">5v / 1e</text><text x="190" y="75" font-size="12" fill="currentColor">■ vigentes 5</text><text x="190" y="95" font-size="12" fill="currentColor">■ expirados 1</text><text x="190" y="115" font-size="12" fill="currentColor">total 6</text></svg></div>
+<div class="card"><h3>Frequência das buscas de exemplo</h3><svg viewBox="0 0 640 240" role="img" aria-label="Frequencia por busca de exemplo, maximo 2" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto"><title>Frequencia das buscas de exemplo (max 2)</title><text x="10" y="46" font-size="11" fill="currentColor">slaves [publico]</text><rect x="260" y="30" width="300.0" height="22" rx="4" fill="#16a34a"><title>slaves [publico]: freq 2</title></rect><text x="566.0" y="46" font-size="11" fill="currentColor">2</text>
+<text x="10" y="76" font-size="11" fill="currentColor">continent [publico]</text><rect x="260" y="60" width="2.0" height="22" rx="4" fill="#9ca3af"><title>continent [publico]: freq 0</title></rect><text x="268.0" y="76" font-size="11" fill="currentColor">0</text>
+<text x="10" y="106" font-size="11" fill="currentColor">continent [arquivista]</text><rect x="260" y="90" width="300.0" height="22" rx="4" fill="#16a34a"><title>continent [arquivista]: freq 2</title></rect><text x="566.0" y="106" font-size="11" fill="currentColor">2</text>
+<text x="10" y="136" font-size="11" fill="currentColor">truths [publico]</text><rect x="260" y="120" width="2.0" height="22" rx="4" fill="#9ca3af"><title>truths [publico]: freq 0</title></rect><text x="268.0" y="136" font-size="11" fill="currentColor">0</text>
+<text x="10" y="166" font-size="11" fill="currentColor">truths [arquivista]</text><rect x="260" y="150" width="150.0" height="22" rx="4" fill="#16a34a"><title>truths [arquivista]: freq 1</title></rect><text x="416.0" y="166" font-size="11" fill="currentColor">1</text>
+<text x="10" y="196" font-size="11" fill="currentColor">qwertyxyzabc [publico]</text><rect x="260" y="180" width="2.0" height="22" rx="4" fill="#9ca3af"><title>qwertyxyzabc [publico]: freq 0</title></rect><text x="268.0" y="196" font-size="11" fill="currentColor">0</text></svg></div>
+</div>
+</section>
+
+<section class="slide" id="s6">
+<h2>Resultados — buscas por papel + retenção + hashes</h2>
+<h3>Buscas de exemplo por role</h3>
+<table><thead><tr><th>termo</th><th>role</th><th>resultados</th><th>motivo</th></tr></thead><tbody>
+<tr><td><code>slaves</code></td><td>publico</td><td>emancipation_proclamation_1863 x2</td><td>ok</td></tr>
+<tr><td><code>continent</code></td><td>publico</td><td>—</td><td>acesso negado para role publico: 2 ocorrência(s) em documento(s) restrito(s) ou expirado(s); conteúdo omitido</td></tr>
+<tr><td><code>continent</code></td><td>arquivista</td><td>monroe_doctrine_1823 x2</td><td>ok</td></tr>
+<tr><td><code>truths</code></td><td>publico</td><td>—</td><td>acesso negado para role publico: 1 ocorrência(s) em documento(s) restrito(s) ou expirado(s); conteúdo omitido</td></tr>
+<tr><td><code>truths</code></td><td>arquivista</td><td>declaration_independence_1776 x1</td><td>ok</td></tr>
+<tr><td><code>qwertyxyzabc</code></td><td>publico</td><td>—</td><td>termo não encontrado no índice</td></tr>
+</tbody></table>
+<h3>Retenção por documento + hash [:8]</h3>
+<table><thead><tr><th>doc_id</th><th>status</th><th>motivo</th><th>sha[:8]</th></tr></thead><tbody>
+<tr><td><code>amendment_19_1920</code></td><td>vigente</td><td>sem expiração definida; vigente</td><td><code>5d0d7046</code></td></tr>
+<tr><td><code>bill_of_rights_1789</code></td><td>vigente</td><td>sem expiração definida; vigente</td><td><code>d3df52fc</code></td></tr>
+<tr><td><code>constitution_1787</code></td><td>vigente</td><td>vigente pela política: reter_ate_ano 2100 &gt;= 2026</td><td><code>ae717399</code></td></tr>
+<tr><td><code>declaration_independence_1776</code></td><td>expirado</td><td>documento expirado pela política: reter_ate_ano 1900 &lt; 2026</td><td><code>4996612f</code></td></tr>
+<tr><td><code>emancipation_proclamation_1863</code></td><td>vigente</td><td>sem expiração definida; vigente</td><td><code>5615c796</code></td></tr>
+<tr><td><code>monroe_doctrine_1823</code></td><td>vigente</td><td>sem expiração definida; vigente</td><td><code>c9b4275a</code></td></tr>
+</tbody></table>
+</section>
+
+<section class="slide" id="s7">
+<h2>Limites + reprodução em 1 comando</h2>
+<ul>
+<li>Corpus fixo de 6 docs; tokenização <code>[a-z]+</code>, sem stemming.</li>
+<li>1 restrito + 1 expirado simulado; retenção simulada (1900/2100, ref 2026) — único dado não-real.</li>
+<li>Sem OCR, sem rede, sem persistência além de JSON; só stdlib; HTML/CSS/JS inline offline.</li>
+</ul>
+<p><strong>Reprodução (copie e cole):</strong></p>
+<pre><code>python3 scripts/ingest.py && python3 scripts/indice.py && python3 scripts/retencao.py && python3 painel/gerar_painel.py && python3 -m unittest discover -s tests -v</code></pre>
+<p>Commit âncora F1: <code>8442ce3</code> (de <code>.git_anchor.txt</code>).</p>
+</section>
+
+<section class="slide" id="s8">
+<h2>Fechamento — auditável, reproduzível, MIT</h2>
+<p>Entrega F2: apresentação offline + dashboard regenerável por código, todos os números lidos de <code>painel/metricas.json</code> + <code>corpus/*.json</code>. Nada digitado.</p>
+<ul>
+<li>Repo: <code>portfolio/lab-document-lifecycle</code> — <a href="https://github.com/portfolio/lab-document-lifecycle">https://github.com/portfolio/lab-document-lifecycle</a></li>
+<li>Licença MIT — holder Alex (ver LICENSE).</li>
+<li>Gerar: <code>python3 apresentacao/gerar_apresentacao.py</code> + <code>python3 painel/gerar_dashboard.py</code></li>
+</ul>
+<p style="color:var(--mut)">Acesso fontes 2026-12-01 · pipeline 1.0.0-f1 · 6 docs · 1729 termos · 5 vigentes / 1 expirado.</p>
+</section>
+
+</main>
+<script>
+(function(){
+var ids=["s1","s2","s3","s4","s5","s6","s7","s8"];
+function cur(){var h=(location.hash||"#s1").replace("#","");var i=ids.indexOf(h);return i<0?0:i;}
+function show(i){if(i<0)i=0;if(i>ids.length-1)i=ids.length-1;
+var secs=document.querySelectorAll("section.slide");
+secs.forEach(function(s,k){s.classList.toggle("on",k===i);});
+var dots=document.querySelectorAll("a.dot");
+dots.forEach(function(d,k){d.classList.toggle("on",k===i);});
+document.getElementById("pos").textContent=(i+1)+" / "+ids.length;
+if(("#"+ids[i])!==location.hash){history.replaceState(null,"","#"+ids[i]);}}
+document.getElementById("ant").onclick=function(){show(cur()-1);};
+document.getElementById("prox").onclick=function(){show(cur()+1);};
+document.addEventListener("keydown",function(ev){if(ev.key==="ArrowRight")show(cur()+1);if(ev.key==="ArrowLeft")show(cur()-1);});
+window.addEventListener("hashchange",function(){show(cur());});
+document.getElementById("tema").onclick=function(){document.body.classList.toggle("dark");};
+document.querySelector("main").addEventListener("click",function(ev){if(ev.target.tagName==="MAIN")show(cur()+1);});
+show(cur());
+})();
+</script>
+</body>
+</html>
