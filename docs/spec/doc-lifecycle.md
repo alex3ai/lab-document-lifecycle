@@ -1,7 +1,9 @@
 # Especificação — Ciclo de vida documental (DE-19 F1)
 
-> Repo: `lab-document-lifecycle` — piloto público DE-19 Gestão de documentos (Fase A, proposto).
+> Repo: `lab-document-lifecycle` — piloto público DE-19 Gestão de documentos (Fase A).
 > Padrão herdado do DE-18 (aceito F1+F2). Fundação F1: pipeline mínimo sobre 6 documentos reais.
+> **Status: ACEITO pelo operador em 2026-12-01** (F1 fundação + F2 apresentação +
+> F3 medição P/R@k; ver `../../README.md` §13 e `../padrao-apresentacao-dados.md`).
 > Versão do pipeline: `1.0.0-f1`. Ano de referência simulado: `2026`.
 
 ## 1. Corpus — 6 documentos reais

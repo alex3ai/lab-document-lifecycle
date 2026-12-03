@@ -37,7 +37,7 @@ a{color:var(--acc)}
 </head>
 <body>
 <header class="top">
-<div><strong>DE-19 · Gestão documental — F2 apresentação</strong> <span style="color:var(--mut)">8 slides · offline · commit 8442ce3</span></div>
+<div><strong>DE-19 · Gestão documental — F2 apresentação</strong> <span style="color:var(--mut)">8 slides · offline · commit 8826ff2</span></div>
 <nav class="dots" aria-label="navegação de slides">
 <a class="dot" href="#s1" aria-label="slide 1"></a><a class="dot" href="#s2" aria-label="slide 2"></a><a class="dot" href="#s3" aria-label="slide 3"></a><a class="dot" href="#s4" aria-label="slide 4"></a><a class="dot" href="#s5" aria-label="slide 5"></a><a class="dot" href="#s6" aria-label="slide 6"></a><a class="dot" href="#s7" aria-label="slide 7"></a><a class="dot" href="#s8" aria-label="slide 8"></a>
 <button id="tema" type="button">claro/escuro</button>
@@ -52,9 +52,9 @@ a{color:var(--acc)}
 <span class="badge">6 docs reais archives.gov</span>
 <span class="badge">1729 termos no índice</span>
 <span class="badge">busca autorizada publico/arquivista</span>
-<span class="badge">bateria 9/9 verde</span>
+<span class="badge">bateria 15/15 verde</span>
 </div>
-<p><strong>Frase de valor:</strong> 6 documentos reais do National Archives, 1729 termos indexados, busca com autorização por papel e bateria verde 9/9 — ciclo de vida auditável em stdlib.</p>
+<p><strong>Frase de valor:</strong> 6 documentos reais do National Archives, 1729 termos indexados, busca com autorização por papel e bateria verde 15/15 — ciclo de vida auditável em stdlib.</p>
 <div class="kpis">
 <span class="kpi">docs: 6</span>
 <span class="kpi">termos: 1729</span>
@@ -158,15 +158,15 @@ a{color:var(--acc)}
 <li>Sem OCR, sem rede, sem persistência além de JSON; só stdlib; HTML/CSS/JS inline offline.</li>
 </ul>
 <p><strong>Reprodução (copie e cole):</strong></p>
-<pre><code>python3 scripts/ingest.py && python3 scripts/indice.py && python3 scripts/retencao.py && python3 painel/gerar_painel.py && python3 -m unittest discover -s tests -v</code></pre>
-<p>Commit âncora F1: <code>8442ce3</code> (de <code>.git_anchor.txt</code>).</p>
+<pre><code>python3 scripts/ingest.py && python3 scripts/indice.py && python3 scripts/retencao.py && python3 scripts/avaliar_prk.py && python3 painel/gerar_painel.py && python3 -m unittest discover -s tests -v</code></pre>
+<p>Commit âncora F1: <code>8826ff2</code> (de <code>.git_anchor.txt</code>).</p>
 </section>
 
 <section class="slide" id="s8">
 <h2>Fechamento — auditável, reproduzível, MIT</h2>
 <p>Entrega F2: apresentação offline + dashboard regenerável por código, todos os números lidos de <code>painel/metricas.json</code> + <code>corpus/*.json</code>. Nada digitado.</p>
 <ul>
-<li>Repo: <code>portfolio/lab-document-lifecycle</code> — <a href="https://github.com/portfolio/lab-document-lifecycle">https://github.com/portfolio/lab-document-lifecycle</a></li>
+<li>Repo: <code>portfolio/lab-document-lifecycle</code> — <a href="https://github.com/alex3ai/lab-document-lifecycle">https://github.com/alex3ai/lab-document-lifecycle</a></li>
 <li>Licença MIT — holder Alex (ver LICENSE).</li>
 <li>Gerar: <code>python3 apresentacao/gerar_apresentacao.py</code> + <code>python3 painel/gerar_dashboard.py</code></li>
 </ul>

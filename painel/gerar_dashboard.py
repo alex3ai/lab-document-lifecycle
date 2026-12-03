@@ -37,6 +37,16 @@ def ler_ancora():
             return txt
     except FileNotFoundError:
         pass
+    try:
+        import subprocess
+        r = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"],
+            capture_output=True, text=True, cwd=str(BASE), timeout=15,
+        )
+        if r.returncode == 0 and re.fullmatch(r"[0-9a-f]{7,40}", r.stdout.strip()):
+            return r.stdout.strip()
+    except Exception:
+        pass
     return COMMIT_FALLBACK
 
 

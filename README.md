@@ -41,6 +41,33 @@ Cada documento do acervo percorre 5 etapas, todas registradas e reproduzíveis:
    pública mas segue listada no relatório com o motivo; `constitution` (2100)
    segue vigente. O painel fecha o ciclo com resumo, métricas, slides e dashboard.
 
+### Teste rápido (2 comandos, saída real)
+
+```bash
+$ python3 scripts/busca.py slaves --role publico
+{
+  "motivo": null,
+  "resultados": [{ "doc_id": "emancipation_proclamation_1863", "freq": 2 }]
+}
+
+$ python3 scripts/busca.py continent --role publico
+{
+  "motivo": "acesso negado para role publico: 2 ocorrência(s) em documento(s) restrito(s) ou expirado(s); conteúdo omitido",
+  "resultados": []
+}
+```
+
+### Matriz de autorização (quem vê o quê)
+
+| documento | classe | expirado? | `publico` | `arquivista` |
+|---|---|---|---|---|
+| `bill_of_rights_1789` | publico | não | vê | vê |
+| `declaration_independence_1776` | publico | **sim (1900)** | **negado** | vê |
+| `emancipation_proclamation_1863` | publico | não | vê | vê |
+| `amendment_19_1920` | publico | não | vê | vê |
+| `constitution_1787` | publico | não | vê | vê |
+| `monroe_doctrine_1823` | **restrito** | não | **negado** | vê |
+
 ## 3. Para quem
 
 - **Curadores e arquivistas** — precisam de ciclo de vida mínimo auditável: todo
@@ -186,6 +213,18 @@ SOURCES.md README.md
 
 (`resultado.json`/`progresso.log` vivem nos outputs do Prime, fora do git.)
 
+### Dicionário dos dados (`corpus/` + `painel/`)
+
+| arquivo | conteúdo | chave |
+|---|---|---|
+| `corpus/metadados.json` | 6 objetos com `doc_id, titulo, ano, arquivo_fonte, fonte_url, licenca, hash_sha256, bytes, linhas, classe_acesso, versao_pipeline` | `doc_id` |
+| `corpus/hashes.json` | mapa `doc_id → sha256` (releitura dos bytes) | `doc_id` |
+| `corpus/indice.json` | mapa `termo → {doc_id: frequência}` (1729 termos) | termo |
+| `corpus/estado_retencao.json` | lista `{doc_id, reter_ate_ano, ano_referencia, status, motivo}` | `doc_id` |
+| `painel/metricas.json` | `n_docs, n_termos, n_expirados, n_vigentes` + buscas de exemplo + estado | — |
+| `painel/gabarito_prk.json` | `{queries: [{termo, relevantes[]}], metodo, substituicao}` | `termo` |
+| `painel/prk.json` | `{tabela: [{termo, role, k, retornados, hits_topk, precision_at_k, recall_at_k, sem_resultados}], medias[], ks[]}` | (termo, role, k) |
+
 ## 11. Reprodução — 1 comando
 
 ```bash
@@ -204,6 +243,21 @@ byte-idêntico (geradores determinísticos). Todo `open` usa
 - Recall top-k limitado por k (caso `states`: 6 relevantes > k_max=5).
 - Sem OCR, sem rede, sem persistência além de JSON; custo de LLM não auditável
   nesta entrega (`tokens_consumidos=0`).
+
+### Perguntas frequentes
+
+- **Por que o R@k do público é baixo (0.53)?** Por desenho: 2 das 6 queries
+  (`continent` no restrito, `truths` no expirado) são negadas ao público (R=0).
+  O threshold R@5≥0.50 quantifica exatamente esse preço da autorização.
+- **Por que `states` ficou fora do gabarito?** Tem 6 relevantes e k_max=5, então
+  R@5 seria ≤5/6 por construção. Está documentado e medido como caso
+  exploratório (arq 5/6, pub 4/6) — não é defeito da busca.
+- **A âncora do rodapé muda a cada commit?** Sim, de propósito: o gerador lê
+  `.git_anchor.txt` (workspace Prime) ou `git rev-parse --short HEAD` (PC),
+  então o rodapé sempre aponta o commit que gerou aquele HTML.
+- **Posso adicionar documentos?** Sim: dropped txt em `corpus_fonte/` + rode o
+  §11. Mas `monroe` restrito, anos 1900/2100 e o gabarito P/R@k presumem os 6
+  docs atuais — revise convenções e thresholds antes.
 
 ## 13. Histórico
 

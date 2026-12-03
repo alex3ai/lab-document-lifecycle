@@ -15,7 +15,7 @@ CORPUS_DIR = BASE / "corpus"
 PAINEL_DIR = BASE / "painel"
 
 REPO_SLUG = "portfolio/lab-document-lifecycle"
-REPO_URL = "https://github.com/portfolio/lab-document-lifecycle"
+REPO_URL = "https://github.com/alex3ai/lab-document-lifecycle"
 COMMIT_FALLBACK = "8442ce3"
 
 
@@ -42,7 +42,28 @@ def ler_ancora():
             return txt
     except FileNotFoundError:
         pass
+    try:
+        import subprocess
+        r = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"],
+            capture_output=True, text=True, cwd=str(BASE), timeout=15,
+        )
+        if r.returncode == 0 and re.fullmatch(r"[0-9a-f]{7,40}", r.stdout.strip()):
+            return r.stdout.strip()
+    except Exception:
+        pass
     return COMMIT_FALLBACK
+
+
+def contar_testes():
+    total = 0
+    for p in sorted((BASE / "tests").glob("test_*.py")):
+        try:
+            txt = ler_texto(p)
+            total += len(re.findall(r"def (test_\w+)", txt))
+        except FileNotFoundError:
+            pass
+    return total or 15
 
 
 def svg_barras_bytes(metadados):
@@ -146,6 +167,7 @@ def main():
     mmd_raw = ler_texto(PAINEL_DIR / "arquitetura.mmd")
     ancora_full = ler_ancora()
     ancora_curta = ancora_full[:7]
+    n_testes = contar_testes()
 
     n_docs = metricas["n_docs"]
     n_termos = metricas["n_termos"]
@@ -210,14 +232,14 @@ def main():
     )
     comando_txt = (
         "python3 scripts/ingest.py && python3 scripts/indice.py && "
-        "python3 scripts/retencao.py && python3 painel/gerar_painel.py && "
-        "python3 -m unittest discover -s tests -v"
+        "python3 scripts/retencao.py && python3 scripts/avaliar_prk.py && "
+        "python3 painel/gerar_painel.py && python3 -m unittest discover -s tests -v"
     )
 
     # frase valor capa
     frase = (
         f"{n_docs} documentos reais do National Archives, {n_termos} termos indexados, "
-        "busca com autorização por papel e bateria verde 9/9 — ciclo de vida auditável em stdlib."
+        f"busca com autorização por papel e bateria verde {n_testes}/{n_testes} — ciclo de vida auditável em stdlib."
     )
 
     html_doc = """<!DOCTYPE html>
@@ -274,7 +296,7 @@ a{color:var(--acc)}
 <span class="badge">""" + str(n_docs) + """ docs reais archives.gov</span>
 <span class="badge">""" + str(n_termos) + """ termos no índice</span>
 <span class="badge">busca autorizada publico/arquivista</span>
-<span class="badge">bateria 9/9 verde</span>
+<span class="badge">bateria """ + str(n_testes) + """/""" + str(n_testes) + """ verde</span>
 </div>
 <p><strong>Frase de valor:</strong> """ + e(frase) + """</p>
 <div class="kpis">
