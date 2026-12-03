@@ -93,11 +93,11 @@ def svg_donut_retencao(n_vigentes, n_expirados):
         f"<title>Vigentes {n_vigentes} de {total}; expirados {n_expirados}</title>"
         '<circle cx="90" cy="90" r="60" fill="none" stroke="#e5e7eb" stroke-width="28"/>'
         f'<circle cx="90" cy="90" r="60" fill="none" stroke="#16a34a" stroke-width="28" '
-        f'stroke-dasharray="{len_vig:.1f} {circ:.1f}" transform="rotate(-90 90 180)">'
+        f'stroke-dasharray="{len_vig:.1f} {circ:.1f}" transform="rotate(-90 90 90)">'
         f"<title>Vigentes: {n_vigentes}</title></circle>"
         f'<circle cx="90" cy="90" r="60" fill="none" stroke="#dc2626" stroke-width="28" '
         f'stroke-dasharray="{len_exp:.1f} {circ:.1f}" stroke-dashoffset="{-len_vig:.1f}" '
-        'transform="rotate(-90 90 180)">'
+        'transform="rotate(-90 90 90)">'
         f"<title>Expirados: {n_expirados}</title></circle>"
         f'<text x="90" y="95" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">{n_vigentes}v / {n_expirados}e</text>'
         f'<text x="190" y="72" font-size="13" fill="currentColor"><tspan fill="#16a34a">\u25cf</tspan> vigentes {n_vigentes}</text>'
@@ -204,7 +204,7 @@ def main():
     for m in sorted(medias_prk, key=lambda x: (x.get("role", ""), x.get("k", 0))):
         linhas_prk.append(
             "<tr><td>" + e(m.get("role", "")) + "</td>"
-            "<td>@" + e(str(m.get("k", ""))) + "</td>"
+            "<td>" + e(str(m.get("k", ""))) + "</td>"
             "<td>" + ("%.4f" % m["media_precisao"] if m.get("media_precisao") is not None else "&mdash;") + "</td>"
             "<td>" + ("%.4f" % m["media_recall"] if m.get("media_recall") is not None else "&mdash;") + "</td>"
             "<td>" + e(str(m.get("n_avaliadas", ""))) + "/" + e(str(m.get("n_total", ""))) + "</td></tr>"
@@ -213,8 +213,8 @@ def main():
     sec_prk = ""
     if linhas_prk:
         sec_prk = (
-            '<section class="card wide"><h2>Precis&atilde;o / Recall@k (F3, thresholds atendidos)</h2>'
-            '<table><thead><tr><th>role</th><th>k</th><th>P@k</th><th>R@k</th><th>avaliadas/total</th></tr></thead>'
+            '<h2 class="sec">Precis&atilde;o / Recall@k (F3, thresholds atendidos)</h2>'
+            '<section class="card wide"><table><thead><tr><th>role</th><th>k</th><th>P@k</th><th>R@k</th><th>avaliadas/total</th></tr></thead>'
             "<tbody>\n" + tab_prk + "\n</tbody></table>"
             '<p class="note">Arquivista P@1=R@5=1.00 &middot; p&uacute;blico P@1=1.00 (4/6 avaliadas), '
             "R@5=0.5333&ge;0.50. Detalhes em <code>painel/prk.json</code>.</p></section>"
