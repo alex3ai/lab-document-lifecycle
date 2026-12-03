@@ -51,31 +51,23 @@ def contar_testes():
     return total or 15
 
 
-def svg_barras_bytes(metadados):
+def html_barras_bytes(metadados):
     ordenados = sorted(metadados, key=lambda m: m["doc_id"])
     vmax = max(m["bytes"] for m in ordenados) or 1
-    w_max = 380.0
-    bh = 30
-    gap = 14
-    topo = 30
-    altura = topo + len(ordenados) * (bh + gap) + 30
-    largura = 640
     partes = []
-    for i, m in enumerate(ordenados):
-        y = topo + i * (bh + gap)
-        larg = max((m["bytes"] / vmax) * w_max, 3.0)
+    for m in ordenados:
+        pct = (m["bytes"] / vmax) * 100.0
         doc = html.escape(m["doc_id"])
         partes.append(
-            f'<text x="10" y="{y + 20}" font-size="15" fill="currentColor">{doc}</text>'
-            f'<rect x="230" y="{y}" width="{larg:.1f}" height="{bh}" rx="6" fill="#4f46e5">'
-            f"<title>{doc}: {m['bytes']} bytes, {m['linhas']} linhas</title></rect>"
-            f'<text x="{230 + larg + 8:.1f}" y="{y + 20}" font-size="15" font-weight="600" fill="currentColor">{m["bytes"]}</text>'
+            f'<div class="hrow" title="{doc}: {m["bytes"]} bytes, {m["linhas"]} linhas">'
+            f'<div class="hlabel">{doc}</div>'
+            f'<div class="htrack"><div class="hfill" style="width:{pct:.1f}%"></div></div>'
+            f'<div class="hval">{m["bytes"]}</div></div>'
         )
     return (
-        f'<svg viewBox="0 0 {largura} {altura}" role="img" '
-        f'aria-label="Bytes por documento, maximo {vmax} bytes" preserveAspectRatio="xMidYMid meet" '
-        'style="width:100%;height:auto;display:block">'
-        f"<title>Bytes por documento (max {vmax})</title>" + "\n".join(partes) + "</svg>"
+        '<div class="hchart" role="img" '
+        f'aria-label="Bytes por documento, maximo {vmax} bytes">'
+        "\n".join(partes) + "</div>"
     )
 
 
@@ -107,34 +99,27 @@ def svg_donut_retencao(n_vigentes, n_expirados):
     )
 
 
-def svg_barras_buscas(buscas):
+def html_barras_buscas(buscas):
     itens = []
     for b in buscas:
         tot = sum(r.get("freq", 0) for r in b.get("resultados", []))
         itens.append((f'{b.get("termo", "")} [{b.get("role", "")}]', tot))
     vmax = max((v for _, v in itens), default=0) or 1
-    w_max = 300.0
-    bh = 26
-    gap = 12
-    topo = 30
-    altura = topo + len(itens) * (bh + gap) + 30
     partes = []
-    for i, (rot, val) in enumerate(itens):
-        y = topo + i * (bh + gap)
-        larg = (val / vmax) * w_max if val else 2.0
+    for rot, val in itens:
+        pct = (val / vmax) * 100.0 if val else 0.0
         rot_e = html.escape(rot)
-        cor = "#16a34a" if val else "#9ca3af"
+        cor = "background:#16a34a" if val else "background:#9ca3af;min-width:4px"
         partes.append(
-            f'<text x="10" y="{y + 18}" font-size="15" fill="currentColor">{rot_e}</text>'
-            f'<rect x="260" y="{y}" width="{larg:.1f}" height="{bh}" rx="6" fill="{cor}">'
-            f"<title>{rot_e}: freq {val}</title></rect>"
-            f'<text x="{260 + larg + 8:.1f}" y="{y + 18}" font-size="15" font-weight="600" fill="currentColor">{val}</text>'
+            f'<div class="hrow" title="{rot_e}: freq {val}">'
+            f'<div class="hlabel">{rot_e}</div>'
+            f'<div class="htrack"><div class="hfill" style="width:{pct:.1f}%;{cor}"></div></div>'
+            f'<div class="hval">{val}</div></div>'
         )
     return (
-        f'<svg viewBox="0 0 640 {altura}" role="img" '
-        f'aria-label="Frequencia por busca de exemplo, maximo {vmax}" preserveAspectRatio="xMidYMid meet" '
-        'style="width:100%;height:auto;display:block">'
-        f"<title>Frequencia das buscas de exemplo (max {vmax})</title>" + "\n".join(partes) + "</svg>"
+        '<div class="hchart" role="img" '
+        f'aria-label="Frequencia por busca de exemplo, maximo {vmax}">'
+        "\n".join(partes) + "</div>"
     )
 
 
@@ -160,9 +145,9 @@ def main():
     estado_ord = sorted(estado, key=lambda e: e["doc_id"])
     e = html.escape
 
-    svg_bytes = svg_barras_bytes(mets_ord)
+    html_bytes = html_barras_bytes(mets_ord)
     svg_donut = svg_donut_retencao(n_vig, n_exp)
-    svg_buscas = svg_barras_buscas(buscas)
+    html_buscas = html_barras_buscas(buscas)
 
     linhas_lin = []
     for m in mets_ord:
@@ -267,6 +252,12 @@ a{color:var(--acc)}
 .badge-ok,.badge-out{display:inline-block;border-radius:999px;padding:.1rem .6rem;font-size:.78rem;font-weight:600}
 .badge-ok{background:#dcfce7;color:#166534}
 .badge-out{background:#fee2e2;color:#991b1b}
+.hchart{display:flex;flex-direction:column;gap:.55rem;padding:.2rem 0}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr);gap:.15rem}
+.hlabel{font-size:1rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.htrack{background:#eef2ff;border-radius:8px;height:1.4rem;overflow:hidden}
+.hfill{background:#4f46e5;height:100%;border-radius:8px;min-width:4px}
+.hval{font-size:1rem;font-weight:700}
 footer{max-width:1080px;margin:1.5rem auto 2rem;padding:1rem;border-top:1px solid var(--bd);color:var(--mut);font-size:.82rem}
 @media (max-width:640px){header.hero h1{font-size:1.35rem}table{font-size:.76rem}.grid{grid-template-columns:1fr}}
 </style>
@@ -285,9 +276,9 @@ footer{max-width:1080px;margin:1.5rem auto 2rem;padding:1rem;border-top:1px soli
 <main>
 <h2 class="sec">Visuais (gerados por c&oacute;digo)</h2>
 <div class="grid">
-<div class="card"><h3>Bytes por documento</h3>""" + svg_bytes + """</div>
+<div class="card"><h3>Bytes por documento</h3>""" + html_bytes + """</div>
 <div class="card"><h3>Reten&ccedil;&atilde;o &mdash; """ + str(n_vig) + """ vigentes x """ + str(n_exp) + """ expirado</h3>""" + svg_donut + """</div>
-<div class="card"><h3>Frequ&ecirc;ncia das buscas de exemplo</h3>""" + svg_buscas + """</div>
+<div class="card"><h3>Frequ&ecirc;ncia das buscas de exemplo</h3>""" + html_buscas + """</div>
 </div>
 """ + sec_prk + """
 <h2 class="sec">Linhagem / proveni&ecirc;ncia por documento</h2>
