@@ -55,10 +55,10 @@ def svg_barras_bytes(metadados):
     ordenados = sorted(metadados, key=lambda m: m["doc_id"])
     vmax = max(m["bytes"] for m in ordenados) or 1
     w_max = 380.0
-    bh = 26
-    gap = 12
-    topo = 28
-    altura = topo + len(ordenados) * (bh + gap) + 26
+    bh = 30
+    gap = 14
+    topo = 30
+    altura = topo + len(ordenados) * (bh + gap) + 30
     largura = 640
     partes = []
     for i, m in enumerate(ordenados):
@@ -66,10 +66,10 @@ def svg_barras_bytes(metadados):
         larg = max((m["bytes"] / vmax) * w_max, 3.0)
         doc = html.escape(m["doc_id"])
         partes.append(
-            f'<text x="10" y="{y + 18}" font-size="12" fill="currentColor">{doc}</text>'
+            f'<text x="10" y="{y + 20}" font-size="15" fill="currentColor">{doc}</text>'
             f'<rect x="230" y="{y}" width="{larg:.1f}" height="{bh}" rx="6" fill="#4f46e5">'
             f"<title>{doc}: {m['bytes']} bytes, {m['linhas']} linhas</title></rect>"
-            f'<text x="{230 + larg + 8:.1f}" y="{y + 18}" font-size="12" font-weight="600" fill="currentColor">{m["bytes"]}</text>'
+            f'<text x="{230 + larg + 8:.1f}" y="{y + 20}" font-size="15" font-weight="600" fill="currentColor">{m["bytes"]}</text>'
         )
     return (
         f'<svg viewBox="0 0 {largura} {altura}" role="img" '
@@ -99,10 +99,10 @@ def svg_donut_retencao(n_vigentes, n_expirados):
         f'stroke-dasharray="{len_exp:.1f} {circ:.1f}" stroke-dashoffset="{-len_vig:.1f}" '
         'transform="rotate(-90 90 90)">'
         f"<title>Expirados: {n_expirados}</title></circle>"
-        f'<text x="90" y="95" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">{n_vigentes}v / {n_expirados}e</text>'
-        f'<text x="190" y="72" font-size="13" fill="currentColor"><tspan fill="#16a34a">\u25cf</tspan> vigentes {n_vigentes}</text>'
-        f'<text x="190" y="94" font-size="13" fill="currentColor"><tspan fill="#dc2626">\u25cf</tspan> expirados {n_expirados}</text>'
-        f'<text x="190" y="116" font-size="13" fill="currentColor">total {total}</text>'
+        f'<text x="90" y="95" text-anchor="middle" font-size="20" font-weight="700" fill="currentColor">{n_vigentes}v / {n_expirados}e</text>'
+        f'<text x="190" y="72" font-size="15" fill="currentColor"><tspan fill="#16a34a">\u25cf</tspan> vigentes {n_vigentes}</text>'
+        f'<text x="190" y="94" font-size="15" fill="currentColor"><tspan fill="#dc2626">\u25cf</tspan> expirados {n_expirados}</text>'
+        f'<text x="190" y="116" font-size="15" fill="currentColor">total {total}</text>'
         "</svg>"
     )
 
@@ -114,10 +114,10 @@ def svg_barras_buscas(buscas):
         itens.append((f'{b.get("termo", "")} [{b.get("role", "")}]', tot))
     vmax = max((v for _, v in itens), default=0) or 1
     w_max = 300.0
-    bh = 22
-    gap = 10
-    topo = 28
-    altura = topo + len(itens) * (bh + gap) + 26
+    bh = 26
+    gap = 12
+    topo = 30
+    altura = topo + len(itens) * (bh + gap) + 30
     partes = []
     for i, (rot, val) in enumerate(itens):
         y = topo + i * (bh + gap)
@@ -125,10 +125,10 @@ def svg_barras_buscas(buscas):
         rot_e = html.escape(rot)
         cor = "#16a34a" if val else "#9ca3af"
         partes.append(
-            f'<text x="10" y="{y + 16}" font-size="12" fill="currentColor">{rot_e}</text>'
+            f'<text x="10" y="{y + 18}" font-size="15" fill="currentColor">{rot_e}</text>'
             f'<rect x="260" y="{y}" width="{larg:.1f}" height="{bh}" rx="6" fill="{cor}">'
             f"<title>{rot_e}: freq {val}</title></rect>"
-            f'<text x="{260 + larg + 8:.1f}" y="{y + 16}" font-size="12" font-weight="600" fill="currentColor">{val}</text>'
+            f'<text x="{260 + larg + 8:.1f}" y="{y + 18}" font-size="15" font-weight="600" fill="currentColor">{val}</text>'
         )
     return (
         f'<svg viewBox="0 0 640 {altura}" role="img" '
