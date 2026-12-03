@@ -234,9 +234,11 @@ MIT License, holder Alex (ver `LICENSE`).
   dados reais (6 archives.gov + hashes), método, dashboard (3 SVG por código),
   resultados, limites+reprodução, fechamento MIT. Navegação por setas/teclado/
   clique, tema claro/escuro, responsivo, imprime em PDF.
+  Online (GitHub Pages): https://alex3ai.github.io/lab-document-lifecycle/apresentacao/
 - Dashboard regenerável: `painel/dashboard.html` — KPIs (6 docs, 1729 termos,
   5 vigentes/1 expirado, bateria 15/15), mesmos 3 SVG, linhagem/proveniência,
   buscas exemplo, retenção, rodapé auditoria.
+  Online (GitHub Pages): https://alex3ai.github.io/lab-document-lifecycle/painel/dashboard.html
 - Padrão: `docs/padrao-apresentacao-dados.md`.
 - Gerar (fonte da verdade, HTML nunca editado à mão):
 
